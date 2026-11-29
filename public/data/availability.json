@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "startedAt": "2026-11-28T20:56:01.322Z",
+  "startedAt": "2026-11-29T21:17:51.393Z",
   "results": [
     {
       "id": "244714079",
@@ -8,10 +8,10 @@
       "status": "ok",
       "copies": 24,
       "available": 0,
-      "holds": 127,
+      "holds": 129,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T20:56:03.831Z",
-      "locationsCheckedAt": "2026-11-28T20:56:06.344Z"
+      "countsCheckedAt": "2026-11-29T21:17:53.900Z",
+      "locationsCheckedAt": "2026-11-29T21:17:56.466Z"
     },
     {
       "id": "245120325",
@@ -19,10 +19,10 @@
       "status": "ok",
       "copies": 18,
       "available": 0,
-      "holds": 79,
+      "holds": 81,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T20:56:11.024Z",
-      "locationsCheckedAt": "2026-11-28T20:56:13.852Z"
+      "countsCheckedAt": "2026-11-29T21:18:01.200Z",
+      "locationsCheckedAt": "2026-11-29T21:18:03.942Z"
     },
     {
       "id": "242764839",
@@ -30,15 +30,15 @@
       "status": "ok",
       "copies": 4,
       "available": 1,
-      "holds": 14,
+      "holds": 13,
       "availableCopies": [
         {
           "location": "Capitol Hill Branch",
-          "status": "Not yet shelved"
+          "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T20:56:18.510Z",
-      "locationsCheckedAt": "2026-11-28T20:56:21.320Z"
+      "countsCheckedAt": "2026-11-29T21:18:08.538Z",
+      "locationsCheckedAt": "2026-11-29T21:18:11.571Z"
     },
     {
       "id": "206318521",
@@ -48,21 +48,17 @@
       "available": 0,
       "holds": 2,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T20:56:25.717Z",
-      "locationsCheckedAt": "2026-11-28T20:56:28.170Z"
+      "countsCheckedAt": "2026-11-29T21:18:16.163Z",
+      "locationsCheckedAt": "2026-11-29T21:18:19.214Z"
     },
     {
       "id": "211479192",
       "recordId": "S246C1230133",
       "status": "ok",
       "copies": 29,
-      "available": 14,
-      "holds": 2,
+      "available": 13,
+      "holds": 1,
       "availableCopies": [
-        {
-          "location": "Central Library",
-          "status": "In"
-        },
         {
           "location": "Columbia Branch",
           "status": "In"
@@ -116,8 +112,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T20:56:32.629Z",
-      "locationsCheckedAt": "2026-11-28T20:56:35.512Z"
+      "countsCheckedAt": "2026-11-29T21:18:25.072Z",
+      "locationsCheckedAt": "2026-11-29T21:18:28.830Z"
     },
     {
       "id": "55172725",
@@ -132,8 +128,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T20:56:40.224Z",
-      "locationsCheckedAt": "2026-11-28T20:56:42.556Z"
+      "countsCheckedAt": "2026-11-29T21:18:34.855Z",
+      "locationsCheckedAt": "2026-11-29T21:18:37.876Z"
     },
     {
       "id": "276767",
@@ -141,10 +137,10 @@
       "status": "ok",
       "copies": 3,
       "available": 0,
-      "holds": 0,
+      "holds": 1,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T20:56:47.131Z",
-      "locationsCheckedAt": "2026-11-28T20:56:50.085Z"
+      "countsCheckedAt": "2026-11-29T21:18:42.648Z",
+      "locationsCheckedAt": "2026-11-29T21:18:45.373Z"
     },
     {
       "id": "8701960",
@@ -154,8 +150,8 @@
       "available": 0,
       "holds": 3,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T20:56:54.702Z",
-      "locationsCheckedAt": "2026-11-28T20:56:57.539Z"
+      "countsCheckedAt": "2026-11-29T21:18:50.484Z",
+      "locationsCheckedAt": "2026-11-29T21:18:53.783Z"
     },
     {
       "id": "55748103",
@@ -182,8 +178,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T20:57:02.074Z",
-      "locationsCheckedAt": "2026-11-28T20:57:04.952Z"
+      "countsCheckedAt": "2026-11-29T21:18:58.630Z",
+      "locationsCheckedAt": "2026-11-29T21:19:01.680Z"
     },
     {
       "id": "54860585",
@@ -195,7 +191,7 @@
       "availableCopies": [
         {
           "location": "Douglass-Truth Branch",
-          "status": "Not yet shelved"
+          "status": "In"
         },
         {
           "location": "Greenwood Branch",
@@ -210,8 +206,8 @@
           "status": "Not yet shelved"
         }
       ],
-      "countsCheckedAt": "2026-11-28T20:57:09.593Z",
-      "locationsCheckedAt": "2026-11-28T20:57:12.499Z"
+      "countsCheckedAt": "2026-11-29T21:19:06.431Z",
+      "locationsCheckedAt": "2026-11-29T21:19:10.135Z"
     },
     {
       "id": "29751398",
@@ -221,8 +217,8 @@
       "available": 0,
       "holds": 6,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T20:57:16.938Z",
-      "locationsCheckedAt": "2026-11-28T20:57:19.729Z"
+      "countsCheckedAt": "2026-11-29T21:19:14.691Z",
+      "locationsCheckedAt": "2026-11-29T21:19:17.977Z"
     },
     {
       "id": "25852784",
@@ -230,15 +226,15 @@
       "status": "ok",
       "copies": 6,
       "available": 1,
-      "holds": 0,
+      "holds": 1,
       "availableCopies": [
         {
           "location": "Douglass-Truth Branch",
           "status": "Not yet shelved"
         }
       ],
-      "countsCheckedAt": "2026-11-28T20:57:24.306Z",
-      "locationsCheckedAt": "2026-11-28T20:57:26.812Z"
+      "countsCheckedAt": "2026-11-29T21:19:24.525Z",
+      "locationsCheckedAt": "2026-11-29T21:19:27.415Z"
     },
     {
       "id": "58146427",
@@ -265,8 +261,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T20:57:31.370Z",
-      "locationsCheckedAt": "2026-11-28T20:57:33.788Z"
+      "countsCheckedAt": "2026-11-29T21:19:32.606Z",
+      "locationsCheckedAt": "2026-11-29T21:19:36.100Z"
     },
     {
       "id": "52639051",
@@ -289,8 +285,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T20:57:38.250Z",
-      "locationsCheckedAt": "2026-11-28T20:57:41.061Z"
+      "countsCheckedAt": "2026-11-29T21:19:41.651Z",
+      "locationsCheckedAt": "2026-11-29T21:19:46.460Z"
     },
     {
       "id": "18114322",
@@ -298,10 +294,10 @@
       "status": "ok",
       "copies": 8,
       "available": 0,
-      "holds": 29,
+      "holds": 27,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T20:57:45.643Z",
-      "locationsCheckedAt": "2026-11-28T20:57:48.546Z"
+      "countsCheckedAt": "2026-11-29T21:19:51.508Z",
+      "locationsCheckedAt": "2026-11-29T21:19:54.868Z"
     },
     {
       "id": "5107",
@@ -311,8 +307,8 @@
       "available": 0,
       "holds": 21,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T20:57:52.940Z",
-      "locationsCheckedAt": "2026-11-28T20:57:55.748Z"
+      "countsCheckedAt": "2026-11-29T21:19:59.357Z",
+      "locationsCheckedAt": "2026-11-29T21:20:02.186Z"
     },
     {
       "id": "58772761",
@@ -379,8 +375,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T20:58:00.180Z",
-      "locationsCheckedAt": "2026-11-28T20:58:02.995Z"
+      "countsCheckedAt": "2026-11-29T21:20:07.544Z",
+      "locationsCheckedAt": "2026-11-29T21:20:10.486Z"
     },
     {
       "id": "11337",
@@ -388,10 +384,10 @@
       "status": "ok",
       "copies": 16,
       "available": 0,
-      "holds": 27,
+      "holds": 26,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T20:58:07.522Z",
-      "locationsCheckedAt": "2026-11-28T20:58:10.265Z"
+      "countsCheckedAt": "2026-11-29T21:20:16.248Z",
+      "locationsCheckedAt": "2026-11-29T21:20:20.074Z"
     },
     {
       "id": "4406",
@@ -399,21 +395,21 @@
       "status": "ok",
       "copies": 49,
       "available": 0,
-      "holds": 210,
+      "holds": 214,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T20:58:15.406Z",
-      "locationsCheckedAt": "2026-11-28T20:58:17.901Z"
+      "countsCheckedAt": "2026-11-29T21:20:24.795Z",
+      "locationsCheckedAt": "2026-11-29T21:20:28.804Z"
     },
     {
       "id": "29044",
       "recordId": "S246C572081",
       "status": "ok",
-      "copies": 28,
+      "copies": 27,
       "available": 0,
-      "holds": 130,
+      "holds": 131,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T20:58:22.228Z",
-      "locationsCheckedAt": "2026-11-28T20:58:24.589Z"
+      "countsCheckedAt": "2026-11-29T21:20:34.667Z",
+      "locationsCheckedAt": "2026-11-29T21:20:37.530Z"
     },
     {
       "id": "156538",
@@ -432,15 +428,15 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T20:58:29.111Z",
-      "locationsCheckedAt": "2026-11-28T20:58:32.082Z"
+      "countsCheckedAt": "2026-11-29T21:20:41.930Z",
+      "locationsCheckedAt": "2026-11-29T21:20:44.321Z"
     },
     {
       "id": "54814839",
       "recordId": "S246C987793",
       "status": "ok",
       "copies": 14,
-      "available": 6,
+      "available": 5,
       "holds": 0,
       "availableCopies": [
         {
@@ -462,14 +458,10 @@
         {
           "location": "Queen Anne Branch",
           "status": "In"
-        },
-        {
-          "location": "Southwest Branch",
-          "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T20:58:36.828Z",
-      "locationsCheckedAt": "2026-11-28T20:58:39.494Z"
+      "countsCheckedAt": "2026-11-29T21:20:48.762Z",
+      "locationsCheckedAt": "2026-11-29T21:20:51.954Z"
     },
     {
       "id": "59228051",
@@ -504,8 +496,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T20:58:43.845Z",
-      "locationsCheckedAt": "2026-11-28T20:58:46.799Z"
+      "countsCheckedAt": "2026-11-29T21:20:56.693Z",
+      "locationsCheckedAt": "2026-11-29T21:20:59.236Z"
     },
     {
       "id": "168668",
@@ -513,10 +505,10 @@
       "status": "ok",
       "copies": 3,
       "available": 0,
-      "holds": 23,
+      "holds": 24,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T20:58:51.198Z",
-      "locationsCheckedAt": "2026-11-28T20:58:54.098Z"
+      "countsCheckedAt": "2026-11-29T21:21:03.609Z",
+      "locationsCheckedAt": "2026-11-29T21:21:06.212Z"
     },
     {
       "id": "39927096",
@@ -531,8 +523,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T20:58:58.671Z",
-      "locationsCheckedAt": "2026-11-28T20:59:01.571Z"
+      "countsCheckedAt": "2026-11-29T21:21:10.657Z",
+      "locationsCheckedAt": "2026-11-29T21:21:13.292Z"
     },
     {
       "id": "56930703",
@@ -551,8 +543,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T20:59:06.024Z",
-      "locationsCheckedAt": "2026-11-28T20:59:09.064Z"
+      "countsCheckedAt": "2026-11-29T21:21:18.274Z",
+      "locationsCheckedAt": "2026-11-29T21:21:20.588Z"
     },
     {
       "id": "37781",
@@ -560,10 +552,10 @@
       "status": "ok",
       "copies": 7,
       "available": 0,
-      "holds": 0,
+      "holds": 1,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T20:59:13.550Z",
-      "locationsCheckedAt": "2026-11-28T20:59:16.483Z"
+      "countsCheckedAt": "2026-11-29T21:21:25.224Z",
+      "locationsCheckedAt": "2026-11-29T21:21:27.526Z"
     },
     {
       "id": "33917",
@@ -573,8 +565,8 @@
       "available": 0,
       "holds": 3,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T20:59:21.366Z",
-      "locationsCheckedAt": "2026-11-28T20:59:24.213Z"
+      "countsCheckedAt": "2026-11-29T21:21:33.267Z",
+      "locationsCheckedAt": "2026-11-29T21:21:35.594Z"
     },
     {
       "id": "14942",
@@ -584,8 +576,8 @@
       "available": 0,
       "holds": 4,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T20:59:28.699Z",
-      "locationsCheckedAt": "2026-11-28T20:59:31.520Z"
+      "countsCheckedAt": "2026-11-29T21:21:40.158Z",
+      "locationsCheckedAt": "2026-11-29T21:21:42.635Z"
     },
     {
       "id": "58284121",
@@ -613,15 +605,15 @@
         },
         {
           "location": "Rainier Beach Branch",
-          "status": "Not yet shelved"
+          "status": "In"
         },
         {
           "location": "Southwest Branch",
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T20:59:36.023Z",
-      "locationsCheckedAt": "2026-11-28T20:59:38.917Z"
+      "countsCheckedAt": "2026-11-29T21:21:47.196Z",
+      "locationsCheckedAt": "2026-11-29T21:21:49.507Z"
     },
     {
       "id": "58311285",
@@ -636,8 +628,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T20:59:43.416Z",
-      "locationsCheckedAt": "2026-11-28T20:59:45.755Z"
+      "countsCheckedAt": "2026-11-29T21:21:54.861Z",
+      "locationsCheckedAt": "2026-11-29T21:21:58.071Z"
     },
     {
       "id": "60097452",
@@ -664,8 +656,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T20:59:50.184Z",
-      "locationsCheckedAt": "2026-11-28T20:59:53.009Z"
+      "countsCheckedAt": "2026-11-29T21:22:02.685Z",
+      "locationsCheckedAt": "2026-11-29T21:22:05.405Z"
     },
     {
       "id": "59387726",
@@ -680,8 +672,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T20:59:57.677Z",
-      "locationsCheckedAt": "2026-11-28T21:00:00.903Z"
+      "countsCheckedAt": "2026-11-29T21:22:09.804Z",
+      "locationsCheckedAt": "2026-11-29T21:22:12.344Z"
     },
     {
       "id": "53414230",
@@ -696,8 +688,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:00:05.644Z",
-      "locationsCheckedAt": "2026-11-28T21:00:08.240Z"
+      "countsCheckedAt": "2026-11-29T21:22:16.865Z",
+      "locationsCheckedAt": "2026-11-29T21:22:19.844Z"
     },
     {
       "id": "55648820",
@@ -748,8 +740,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:00:13.129Z",
-      "locationsCheckedAt": "2026-11-28T21:00:16.492Z"
+      "countsCheckedAt": "2026-11-29T21:22:24.490Z",
+      "locationsCheckedAt": "2026-11-29T21:22:27.321Z"
     },
     {
       "id": "54572129",
@@ -772,19 +764,19 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:00:21.358Z",
-      "locationsCheckedAt": "2026-11-28T21:00:24.403Z"
+      "countsCheckedAt": "2026-11-29T21:22:31.732Z",
+      "locationsCheckedAt": "2026-11-29T21:22:34.611Z"
     },
     {
       "id": "245886309",
       "recordId": "S246C1360115",
       "status": "ok",
-      "copies": 104,
+      "copies": 105,
       "available": 0,
-      "holds": 723,
+      "holds": 729,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:00:30.546Z",
-      "locationsCheckedAt": "2026-11-28T21:00:33.735Z"
+      "countsCheckedAt": "2026-11-29T21:22:39.154Z",
+      "locationsCheckedAt": "2026-11-29T21:22:41.999Z"
     },
     {
       "id": "218359661",
@@ -815,15 +807,15 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:00:38.493Z",
-      "locationsCheckedAt": "2026-11-28T21:00:41.650Z"
+      "countsCheckedAt": "2026-11-29T21:22:46.561Z",
+      "locationsCheckedAt": "2026-11-29T21:22:49.123Z"
     },
     {
       "id": "222376906",
       "recordId": "S246C1283571",
       "status": "ok",
       "copies": 13,
-      "available": 4,
+      "available": 5,
       "holds": 0,
       "availableCopies": [
         {
@@ -839,19 +831,23 @@
           "status": "In"
         },
         {
+          "location": "High Point Branch",
+          "status": "Not yet shelved"
+        },
+        {
           "location": "Wallingford Branch",
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:00:46.896Z",
-      "locationsCheckedAt": "2026-11-28T21:00:50.086Z"
+      "countsCheckedAt": "2026-11-29T21:22:54.034Z",
+      "locationsCheckedAt": "2026-11-29T21:22:56.917Z"
     },
     {
       "id": "240019879",
       "recordId": "S246C1331211",
       "status": "ok",
-      "copies": 56,
-      "available": 20,
+      "copies": 57,
+      "available": 21,
       "holds": 0,
       "availableCopies": [
         {
@@ -864,6 +860,10 @@
         },
         {
           "location": "Central Library",
+          "status": "In"
+        },
+        {
+          "location": "Green Lake Branch",
           "status": "In"
         },
         {
@@ -935,19 +935,19 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:00:55.506Z",
-      "locationsCheckedAt": "2026-11-28T21:00:58.937Z"
+      "countsCheckedAt": "2026-11-29T21:23:01.567Z",
+      "locationsCheckedAt": "2026-11-29T21:23:04.837Z"
     },
     {
       "id": "235260861",
       "recordId": "S246C1329637",
       "status": "ok",
-      "copies": 76,
+      "copies": 77,
       "available": 0,
       "holds": 312,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:01:03.870Z",
-      "locationsCheckedAt": "2026-11-28T21:01:07.199Z"
+      "countsCheckedAt": "2026-11-29T21:23:09.663Z",
+      "locationsCheckedAt": "2026-11-29T21:23:12.415Z"
     },
     {
       "id": "243042918",
@@ -974,8 +974,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:01:11.821Z",
-      "locationsCheckedAt": "2026-11-28T21:01:14.620Z"
+      "countsCheckedAt": "2026-11-29T21:23:16.940Z",
+      "locationsCheckedAt": "2026-11-29T21:23:19.498Z"
     },
     {
       "id": "234943561",
@@ -994,8 +994,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:01:19.913Z",
-      "locationsCheckedAt": "2026-11-28T21:01:22.993Z"
+      "countsCheckedAt": "2026-11-29T21:23:23.934Z",
+      "locationsCheckedAt": "2026-11-29T21:23:26.845Z"
     },
     {
       "id": "17841",
@@ -1003,10 +1003,10 @@
       "status": "ok",
       "copies": 3,
       "available": 0,
-      "holds": 2,
+      "holds": 1,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:01:27.911Z",
-      "locationsCheckedAt": "2026-11-28T21:01:31.826Z"
+      "countsCheckedAt": "2026-11-29T21:23:32.235Z",
+      "locationsCheckedAt": "2026-11-29T21:23:35.726Z"
     },
     {
       "id": "221490953",
@@ -1016,19 +1016,24 @@
       "available": 0,
       "holds": 5,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:01:36.885Z",
-      "locationsCheckedAt": "2026-11-28T21:01:40.443Z"
+      "countsCheckedAt": "2026-11-29T21:23:45.319Z",
+      "locationsCheckedAt": "2026-11-29T21:23:48.635Z"
     },
     {
       "id": "243502731",
       "recordId": "S246C1349560",
       "status": "ok",
       "copies": 5,
-      "available": 0,
+      "available": 1,
       "holds": 0,
-      "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:01:45.077Z",
-      "locationsCheckedAt": "2026-11-28T21:01:48.458Z"
+      "availableCopies": [
+        {
+          "location": "Central Library",
+          "status": "Not yet shelved"
+        }
+      ],
+      "countsCheckedAt": "2026-11-29T21:23:54.595Z",
+      "locationsCheckedAt": "2026-11-29T21:23:57.039Z"
     },
     {
       "id": "218569830",
@@ -1047,8 +1052,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:01:53.479Z",
-      "locationsCheckedAt": "2026-11-28T21:01:57.590Z"
+      "countsCheckedAt": "2026-11-29T21:24:01.863Z",
+      "locationsCheckedAt": "2026-11-29T21:24:04.328Z"
     },
     {
       "id": "231127175",
@@ -1058,8 +1063,8 @@
       "available": 0,
       "holds": 85,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:02:03.501Z",
-      "locationsCheckedAt": "2026-11-28T21:02:06.646Z"
+      "countsCheckedAt": "2026-11-29T21:24:08.814Z",
+      "locationsCheckedAt": "2026-11-29T21:24:11.222Z"
     },
     {
       "id": "243596291",
@@ -1067,10 +1072,10 @@
       "status": "ok",
       "copies": 11,
       "available": 0,
-      "holds": 250,
+      "holds": 262,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:02:11.905Z",
-      "locationsCheckedAt": "2026-11-28T21:02:15.268Z"
+      "countsCheckedAt": "2026-11-29T21:24:15.726Z",
+      "locationsCheckedAt": "2026-11-29T21:24:18.471Z"
     },
     {
       "id": "586852",
@@ -1078,10 +1083,10 @@
       "status": "ok",
       "copies": 9,
       "available": 0,
-      "holds": 13,
+      "holds": 14,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:02:21.027Z",
-      "locationsCheckedAt": "2026-11-28T21:02:23.986Z"
+      "countsCheckedAt": "2026-11-29T21:24:22.955Z",
+      "locationsCheckedAt": "2026-11-29T21:24:25.354Z"
     },
     {
       "id": "62039176",
@@ -1112,19 +1117,23 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:02:28.782Z",
-      "locationsCheckedAt": "2026-11-28T21:02:31.870Z"
+      "countsCheckedAt": "2026-11-29T21:24:29.915Z",
+      "locationsCheckedAt": "2026-11-29T21:24:32.443Z"
     },
     {
       "id": "238226942",
       "recordId": "S246C1319981",
       "status": "ok",
-      "copies": 473,
-      "available": 11,
-      "holds": 183,
+      "copies": 474,
+      "available": 13,
+      "holds": 188,
       "availableCopies": [
         {
-          "location": "Capitol Hill Branch",
+          "location": "Broadview Branch",
+          "status": "In"
+        },
+        {
+          "location": "Columbia Branch",
           "status": "In"
         },
         {
@@ -1136,7 +1145,7 @@
           "status": "In"
         },
         {
-          "location": "Green Lake Branch",
+          "location": "High Point Branch",
           "status": "In"
         },
         {
@@ -1160,6 +1169,10 @@
           "status": "In"
         },
         {
+          "location": "Northeast Branch",
+          "status": "In"
+        },
+        {
           "location": "Rainier Beach Branch",
           "status": "In"
         },
@@ -1168,8 +1181,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:02:37.681Z",
-      "locationsCheckedAt": "2026-11-28T21:02:40.680Z"
+      "countsCheckedAt": "2026-11-29T21:24:38.175Z",
+      "locationsCheckedAt": "2026-11-29T21:24:41.333Z"
     },
     {
       "id": "56269278",
@@ -1179,21 +1192,17 @@
       "available": 0,
       "holds": 17,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:02:45.116Z",
-      "locationsCheckedAt": "2026-11-28T21:02:47.724Z"
+      "countsCheckedAt": "2026-11-29T21:24:46.081Z",
+      "locationsCheckedAt": "2026-11-29T21:24:49.119Z"
     },
     {
       "id": "208580627",
       "recordId": "S246C1223547",
       "status": "ok",
       "copies": 11,
-      "available": 3,
+      "available": 2,
       "holds": 4,
       "availableCopies": [
-        {
-          "location": "Broadview Branch",
-          "status": "In"
-        },
         {
           "location": "Lake City Branch",
           "status": "In"
@@ -1203,22 +1212,18 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:02:52.228Z",
-      "locationsCheckedAt": "2026-11-28T21:02:55.324Z"
+      "countsCheckedAt": "2026-11-29T21:24:53.729Z",
+      "locationsCheckedAt": "2026-11-29T21:24:56.172Z"
     },
     {
       "id": "242678102",
       "recordId": "S246C1329624",
       "status": "ok",
-      "copies": 61,
-      "available": 28,
+      "copies": 60,
+      "available": 27,
       "holds": 0,
       "availableCopies": [
         {
-          "location": "Ballard Branch",
-          "status": "In"
-        },
-        {
           "location": "Beacon Hill Branch",
           "status": "In"
         },
@@ -1241,6 +1246,10 @@
         {
           "location": "Central Library",
           "status": "In"
+        },
+        {
+          "location": "Green Lake Branch",
+          "status": "Not yet shelved"
         },
         {
           "location": "High Point Branch",
@@ -1268,10 +1277,6 @@
         },
         {
           "location": "Mobile Services",
-          "status": "In"
-        },
-        {
-          "location": "Northeast Branch",
           "status": "In"
         },
         {
@@ -1327,8 +1332,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:02:59.895Z",
-      "locationsCheckedAt": "2026-11-28T21:03:02.509Z"
+      "countsCheckedAt": "2026-11-29T21:25:00.633Z",
+      "locationsCheckedAt": "2026-11-29T21:25:03.670Z"
     },
     {
       "id": "239151029",
@@ -1359,8 +1364,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:03:06.935Z",
-      "locationsCheckedAt": "2026-11-28T21:03:10.068Z"
+      "countsCheckedAt": "2026-11-29T21:25:08.580Z",
+      "locationsCheckedAt": "2026-11-29T21:25:12.678Z"
     },
     {
       "id": "236772855",
@@ -1399,8 +1404,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:03:15.094Z",
-      "locationsCheckedAt": "2026-11-28T21:03:17.948Z"
+      "countsCheckedAt": "2026-11-29T21:25:17.815Z",
+      "locationsCheckedAt": "2026-11-29T21:25:21.519Z"
     },
     {
       "id": "232206245",
@@ -1423,8 +1428,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:03:22.488Z",
-      "locationsCheckedAt": "2026-11-28T21:03:25.655Z"
+      "countsCheckedAt": "2026-11-29T21:25:26.142Z",
+      "locationsCheckedAt": "2026-11-29T21:25:29.001Z"
     },
     {
       "id": "241126782",
@@ -1432,8 +1437,12 @@
       "status": "ok",
       "copies": 272,
       "available": 17,
-      "holds": 226,
+      "holds": 230,
       "availableCopies": [
+        {
+          "location": "Ballard Branch",
+          "status": "In"
+        },
         {
           "location": "Ballard Branch",
           "status": "In"
@@ -1443,7 +1452,7 @@
           "status": "In"
         },
         {
-          "location": "Central Library",
+          "location": "Broadview Branch",
           "status": "In"
         },
         {
@@ -1451,15 +1460,11 @@
           "status": "In"
         },
         {
-          "location": "High Point Branch",
-          "status": "In"
-        },
-        {
           "location": "International District/Chinatown Branch",
           "status": "In"
         },
         {
-          "location": "Madrona-Sally Goldmark Branch",
+          "location": "Lake City Branch",
           "status": "In"
         },
         {
@@ -1472,6 +1477,10 @@
         },
         {
           "location": "NewHolly Branch",
+          "status": "In"
+        },
+        {
+          "location": "Northeast Branch",
           "status": "In"
         },
         {
@@ -1497,14 +1506,10 @@
         {
           "location": "Southwest Branch",
           "status": "In"
-        },
-        {
-          "location": "Wallingford Branch",
-          "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:03:30.777Z",
-      "locationsCheckedAt": "2026-11-28T21:03:33.786Z"
+      "countsCheckedAt": "2026-11-29T21:25:34.807Z",
+      "locationsCheckedAt": "2026-11-29T21:25:38.069Z"
     },
     {
       "id": "58416952",
@@ -1512,30 +1517,26 @@
       "status": "ok",
       "copies": 23,
       "available": 0,
-      "holds": 25,
+      "holds": 26,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:03:38.547Z",
-      "locationsCheckedAt": "2026-11-28T21:03:41.637Z"
+      "countsCheckedAt": "2026-11-29T21:25:43.588Z",
+      "locationsCheckedAt": "2026-11-29T21:25:47.661Z"
     },
     {
       "id": "235629842",
       "recordId": "S246C1304189",
       "status": "ok",
       "copies": 4,
-      "available": 2,
+      "available": 1,
       "holds": 1,
       "availableCopies": [
-        {
-          "location": "Central Library",
-          "status": "In"
-        },
         {
           "location": "Southwest Branch",
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:03:46.343Z",
-      "locationsCheckedAt": "2026-11-28T21:03:49.344Z"
+      "countsCheckedAt": "2026-11-29T21:25:52.273Z",
+      "locationsCheckedAt": "2026-11-29T21:25:54.722Z"
     },
     {
       "id": "235993046",
@@ -1543,7 +1544,7 @@
       "status": "ok",
       "copies": 17,
       "available": 4,
-      "holds": 1,
+      "holds": 2,
       "availableCopies": [
         {
           "location": "Ballard Branch",
@@ -1555,23 +1556,23 @@
         },
         {
           "location": "Columbia Branch",
-          "status": "Not yet shelved"
+          "status": "In"
         },
         {
           "location": "Southwest Branch",
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:03:54.770Z",
-      "locationsCheckedAt": "2026-11-28T21:03:57.677Z"
+      "countsCheckedAt": "2026-11-29T21:25:59.487Z",
+      "locationsCheckedAt": "2026-11-29T21:26:02.238Z"
     },
     {
       "id": "241683548",
       "recordId": "S246C1360000",
       "status": "ok",
       "copies": 206,
-      "available": 11,
-      "holds": 414,
+      "available": 10,
+      "holds": 418,
       "availableCopies": [
         {
           "location": "Beacon Hill Branch",
@@ -1582,7 +1583,11 @@
           "status": "In"
         },
         {
-          "location": "Green Lake Branch",
+          "location": "Central Library",
+          "status": "In"
+        },
+        {
+          "location": "Greenwood Branch",
           "status": "In"
         },
         {
@@ -1598,15 +1603,7 @@
           "status": "In"
         },
         {
-          "location": "Magnolia Branch",
-          "status": "In"
-        },
-        {
           "location": "Mobile Services",
-          "status": "In"
-        },
-        {
-          "location": "Northeast Branch",
           "status": "In"
         },
         {
@@ -1614,29 +1611,21 @@
           "status": "In"
         },
         {
-          "location": "Southwest Branch",
+          "location": "Queen Anne Branch",
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:04:02.175Z",
-      "locationsCheckedAt": "2026-11-28T21:04:05.097Z"
+      "countsCheckedAt": "2026-11-29T21:26:07.849Z",
+      "locationsCheckedAt": "2026-11-29T21:26:11.214Z"
     },
     {
       "id": "233717212",
       "recordId": "S246C1312381",
       "status": "ok",
       "copies": 26,
-      "available": 5,
+      "available": 3,
       "holds": 1,
       "availableCopies": [
-        {
-          "location": "Broadview Branch",
-          "status": "In"
-        },
-        {
-          "location": "Central Library",
-          "status": "Not yet shelved"
-        },
         {
           "location": "NewHolly Branch",
           "status": "In"
@@ -1650,24 +1639,19 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:04:09.919Z",
-      "locationsCheckedAt": "2026-11-28T21:04:12.392Z"
+      "countsCheckedAt": "2026-11-29T21:26:15.939Z",
+      "locationsCheckedAt": "2026-11-29T21:26:18.242Z"
     },
     {
       "id": "208840291",
       "recordId": "S246C1209321",
       "status": "ok",
       "copies": 35,
-      "available": 1,
-      "holds": 6,
-      "availableCopies": [
-        {
-          "location": "Rainier Beach Branch",
-          "status": "Not yet shelved"
-        }
-      ],
-      "countsCheckedAt": "2026-11-28T21:04:17.245Z",
-      "locationsCheckedAt": "2026-11-28T21:04:19.691Z"
+      "available": 0,
+      "holds": 7,
+      "availableCopies": [],
+      "countsCheckedAt": "2026-11-29T21:26:23.185Z",
+      "locationsCheckedAt": "2026-11-29T21:26:25.610Z"
     },
     {
       "id": "222376536",
@@ -1694,8 +1678,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:04:24.415Z",
-      "locationsCheckedAt": "2026-11-28T21:04:27.501Z"
+      "countsCheckedAt": "2026-11-29T21:26:30.037Z",
+      "locationsCheckedAt": "2026-11-29T21:26:32.422Z"
     },
     {
       "id": "226743876",
@@ -1703,7 +1687,7 @@
       "status": "ok",
       "copies": 8,
       "available": 7,
-      "holds": 0,
+      "holds": 1,
       "availableCopies": [
         {
           "location": "Central Library",
@@ -1734,8 +1718,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:04:32.230Z",
-      "locationsCheckedAt": "2026-11-28T21:04:35.056Z"
+      "countsCheckedAt": "2026-11-29T21:26:37.491Z",
+      "locationsCheckedAt": "2026-11-29T21:26:39.847Z"
     },
     {
       "id": "231299870",
@@ -1754,8 +1738,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:04:39.643Z",
-      "locationsCheckedAt": "2026-11-28T21:04:42.494Z"
+      "countsCheckedAt": "2026-11-29T21:26:44.937Z",
+      "locationsCheckedAt": "2026-11-29T21:26:48.080Z"
     },
     {
       "id": "18952341",
@@ -1778,8 +1762,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:04:47.087Z",
-      "locationsCheckedAt": "2026-11-28T21:04:49.916Z"
+      "countsCheckedAt": "2026-11-29T21:26:52.646Z",
+      "locationsCheckedAt": "2026-11-29T21:26:55.853Z"
     },
     {
       "id": "58908440",
@@ -1798,8 +1782,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:04:54.368Z",
-      "locationsCheckedAt": "2026-11-28T21:04:57.138Z"
+      "countsCheckedAt": "2026-11-29T21:27:00.383Z",
+      "locationsCheckedAt": "2026-11-29T21:27:02.889Z"
     },
     {
       "id": "228953449",
@@ -1826,8 +1810,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:05:01.981Z",
-      "locationsCheckedAt": "2026-11-28T21:05:05.101Z"
+      "countsCheckedAt": "2026-11-29T21:27:07.439Z",
+      "locationsCheckedAt": "2026-11-29T21:27:09.780Z"
     },
     {
       "id": "215805843",
@@ -1862,8 +1846,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:05:10.103Z",
-      "locationsCheckedAt": "2026-11-28T21:05:13.356Z"
+      "countsCheckedAt": "2026-11-29T21:27:14.624Z",
+      "locationsCheckedAt": "2026-11-29T21:27:17.523Z"
     },
     {
       "id": "42121525",
@@ -1871,17 +1855,17 @@
       "status": "ok",
       "copies": 8,
       "available": 0,
-      "holds": 7,
+      "holds": 8,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:05:18.239Z",
-      "locationsCheckedAt": "2026-11-28T21:05:21.413Z"
+      "countsCheckedAt": "2026-11-29T21:27:22.215Z",
+      "locationsCheckedAt": "2026-11-29T21:27:24.644Z"
     },
     {
       "id": "218569826",
       "recordId": "S246C1246127",
       "status": "ok",
       "copies": 38,
-      "available": 16,
+      "available": 15,
       "holds": 0,
       "availableCopies": [
         {
@@ -1902,15 +1886,11 @@
         },
         {
           "location": "Central Library",
-          "status": "Not yet shelved"
+          "status": "In"
         },
         {
           "location": "Douglass-Truth Branch",
           "status": "Not yet shelved"
-        },
-        {
-          "location": "Lake City Branch",
-          "status": "In"
         },
         {
           "location": "Montlake Branch",
@@ -1949,8 +1929,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:05:26.267Z",
-      "locationsCheckedAt": "2026-11-28T21:05:29.551Z"
+      "countsCheckedAt": "2026-11-29T21:27:29.252Z",
+      "locationsCheckedAt": "2026-11-29T21:27:32.361Z"
     },
     {
       "id": "214152211",
@@ -1958,10 +1938,10 @@
       "status": "ok",
       "copies": 23,
       "available": 0,
-      "holds": 87,
+      "holds": 89,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:05:34.209Z",
-      "locationsCheckedAt": "2026-11-28T21:05:37.321Z"
+      "countsCheckedAt": "2026-11-29T21:27:36.848Z",
+      "locationsCheckedAt": "2026-11-29T21:27:39.356Z"
     },
     {
       "id": "58730649",
@@ -1971,8 +1951,8 @@
       "available": 0,
       "holds": 11,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:05:41.996Z",
-      "locationsCheckedAt": "2026-11-28T21:05:44.880Z"
+      "countsCheckedAt": "2026-11-29T21:27:44.105Z",
+      "locationsCheckedAt": "2026-11-29T21:27:46.624Z"
     },
     {
       "id": "59127770",
@@ -1984,11 +1964,11 @@
       "availableCopies": [
         {
           "location": "Douglass-Truth Branch",
-          "status": "Not yet shelved"
+          "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:05:49.481Z",
-      "locationsCheckedAt": "2026-11-28T21:05:52.375Z"
+      "countsCheckedAt": "2026-11-29T21:27:51.036Z",
+      "locationsCheckedAt": "2026-11-29T21:27:53.737Z"
     },
     {
       "id": "222658339",
@@ -2107,8 +2087,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:05:57.569Z",
-      "locationsCheckedAt": "2026-11-28T21:06:00.518Z"
+      "countsCheckedAt": "2026-11-29T21:27:58.297Z",
+      "locationsCheckedAt": "2026-11-29T21:28:00.743Z"
     },
     {
       "id": "197108968",
@@ -2131,8 +2111,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:06:05.442Z",
-      "locationsCheckedAt": "2026-11-28T21:06:08.280Z"
+      "countsCheckedAt": "2026-11-29T21:28:05.287Z",
+      "locationsCheckedAt": "2026-11-29T21:28:08.181Z"
     },
     {
       "id": "211934958",
@@ -2171,8 +2151,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:06:12.776Z",
-      "locationsCheckedAt": "2026-11-28T21:06:16.170Z"
+      "countsCheckedAt": "2026-11-29T21:28:12.939Z",
+      "locationsCheckedAt": "2026-11-29T21:28:15.249Z"
     },
     {
       "id": "17934530",
@@ -2180,10 +2160,10 @@
       "status": "ok",
       "copies": 13,
       "available": 0,
-      "holds": 1,
+      "holds": 3,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:06:21.180Z",
-      "locationsCheckedAt": "2026-11-28T21:06:24.032Z"
+      "countsCheckedAt": "2026-11-29T21:28:19.897Z",
+      "locationsCheckedAt": "2026-11-29T21:28:22.212Z"
     },
     {
       "id": "197055873",
@@ -2195,11 +2175,11 @@
       "availableCopies": [
         {
           "location": "Northeast Branch",
-          "status": "Not yet shelved"
+          "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:06:28.654Z",
-      "locationsCheckedAt": "2026-11-28T21:06:31.513Z"
+      "countsCheckedAt": "2026-11-29T21:28:26.978Z",
+      "locationsCheckedAt": "2026-11-29T21:28:29.273Z"
     },
     {
       "id": "216488999",
@@ -2209,8 +2189,8 @@
       "available": 0,
       "holds": 2,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:06:36.514Z",
-      "locationsCheckedAt": "2026-11-28T21:06:39.449Z"
+      "countsCheckedAt": "2026-11-29T21:28:33.763Z",
+      "locationsCheckedAt": "2026-11-29T21:28:36.326Z"
     },
     {
       "id": "211004841",
@@ -2241,8 +2221,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:06:43.999Z",
-      "locationsCheckedAt": "2026-11-28T21:06:46.759Z"
+      "countsCheckedAt": "2026-11-29T21:28:40.757Z",
+      "locationsCheckedAt": "2026-11-29T21:28:43.055Z"
     },
     {
       "id": "211953309",
@@ -2273,8 +2253,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:06:51.365Z",
-      "locationsCheckedAt": "2026-11-28T21:06:54.565Z"
+      "countsCheckedAt": "2026-11-29T21:28:47.437Z",
+      "locationsCheckedAt": "2026-11-29T21:28:50.411Z"
     },
     {
       "id": "256008",
@@ -2282,10 +2262,10 @@
       "status": "ok",
       "copies": 19,
       "available": 0,
-      "holds": 89,
+      "holds": 92,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:06:59.464Z",
-      "locationsCheckedAt": "2026-11-28T21:07:01.965Z"
+      "countsCheckedAt": "2026-11-29T21:28:54.911Z",
+      "locationsCheckedAt": "2026-11-29T21:28:57.755Z"
     },
     {
       "id": "52579213",
@@ -2316,8 +2296,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:07:06.522Z",
-      "locationsCheckedAt": "2026-11-28T21:07:09.454Z"
+      "countsCheckedAt": "2026-11-29T21:29:02.195Z",
+      "locationsCheckedAt": "2026-11-29T21:29:04.540Z"
     },
     {
       "id": "13586980",
@@ -2327,8 +2307,8 @@
       "available": 0,
       "holds": 0,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:07:13.931Z",
-      "locationsCheckedAt": "2026-11-28T21:07:16.722Z"
+      "countsCheckedAt": "2026-11-29T21:29:08.891Z",
+      "locationsCheckedAt": "2026-11-29T21:29:11.219Z"
     },
     {
       "id": "775985",
@@ -2351,8 +2331,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:07:21.199Z",
-      "locationsCheckedAt": "2026-11-28T21:07:24.232Z"
+      "countsCheckedAt": "2026-11-29T21:29:15.618Z",
+      "locationsCheckedAt": "2026-11-29T21:29:18.056Z"
     },
     {
       "id": "40915764",
@@ -2362,24 +2342,19 @@
       "available": 0,
       "holds": 1,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:07:28.948Z",
-      "locationsCheckedAt": "2026-11-28T21:07:31.989Z"
+      "countsCheckedAt": "2026-11-29T21:29:22.531Z",
+      "locationsCheckedAt": "2026-11-29T21:29:25.390Z"
     },
     {
       "id": "208430658",
       "recordId": "S246C1220418",
       "status": "ok",
       "copies": 12,
-      "available": 1,
+      "available": 0,
       "holds": 0,
-      "availableCopies": [
-        {
-          "location": "Green Lake Branch",
-          "status": "Not yet shelved"
-        }
-      ],
-      "countsCheckedAt": "2026-11-28T21:07:36.487Z",
-      "locationsCheckedAt": "2026-11-28T21:07:39.366Z"
+      "availableCopies": [],
+      "countsCheckedAt": "2026-11-29T21:29:30.386Z",
+      "locationsCheckedAt": "2026-11-29T21:29:33.304Z"
     },
     {
       "id": "40180098",
@@ -2389,8 +2364,8 @@
       "available": 0,
       "holds": 4,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:07:43.983Z",
-      "locationsCheckedAt": "2026-11-28T21:07:46.265Z"
+      "countsCheckedAt": "2026-11-29T21:29:37.795Z",
+      "locationsCheckedAt": "2026-11-29T21:29:40.145Z"
     },
     {
       "id": "43412959",
@@ -2409,24 +2384,20 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:07:50.679Z",
-      "locationsCheckedAt": "2026-11-28T21:07:53.464Z"
+      "countsCheckedAt": "2026-11-29T21:29:44.718Z",
+      "locationsCheckedAt": "2026-11-29T21:29:47.180Z"
     },
     {
       "id": "210223811",
       "recordId": "S246C1269794",
       "status": "ok",
       "copies": 55,
-      "available": 13,
-      "holds": 1,
+      "available": 12,
+      "holds": 2,
       "availableCopies": [
         {
           "location": "Central Library",
           "status": "In"
-        },
-        {
-          "location": "Central Library",
-          "status": "Not yet shelved"
         },
         {
           "location": "Central Library",
@@ -2473,8 +2444,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:07:58.001Z",
-      "locationsCheckedAt": "2026-11-28T21:08:00.960Z"
+      "countsCheckedAt": "2026-11-29T21:29:51.759Z",
+      "locationsCheckedAt": "2026-11-29T21:29:54.621Z"
     },
     {
       "id": "204169220",
@@ -2501,8 +2472,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:08:05.543Z",
-      "locationsCheckedAt": "2026-11-28T21:08:08.573Z"
+      "countsCheckedAt": "2026-11-29T21:29:59.094Z",
+      "locationsCheckedAt": "2026-11-29T21:30:01.972Z"
     },
     {
       "id": "199798813",
@@ -2525,8 +2496,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:08:13.226Z",
-      "locationsCheckedAt": "2026-11-28T21:08:16.422Z"
+      "countsCheckedAt": "2026-11-29T21:30:06.542Z",
+      "locationsCheckedAt": "2026-11-29T21:30:09.987Z"
     },
     {
       "id": "201751300",
@@ -2561,8 +2532,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:08:21.183Z",
-      "locationsCheckedAt": "2026-11-28T21:08:24.374Z"
+      "countsCheckedAt": "2026-11-29T21:30:19.765Z",
+      "locationsCheckedAt": "2026-11-29T21:30:22.411Z"
     },
     {
       "id": "3985",
@@ -2572,8 +2543,8 @@
       "available": 0,
       "holds": 1,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:08:28.978Z",
-      "locationsCheckedAt": "2026-11-28T21:08:32.218Z"
+      "countsCheckedAt": "2026-11-29T21:30:29.112Z",
+      "locationsCheckedAt": "2026-11-29T21:30:31.349Z"
     },
     {
       "id": "182733784",
@@ -2581,7 +2552,7 @@
       "status": "ok",
       "copies": 16,
       "available": 5,
-      "holds": 0,
+      "holds": 1,
       "availableCopies": [
         {
           "location": "Central Library",
@@ -2604,8 +2575,8 @@
           "status": "Not yet shelved"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:08:37.558Z",
-      "locationsCheckedAt": "2026-11-28T21:08:40.321Z"
+      "countsCheckedAt": "2026-11-29T21:30:42.184Z",
+      "locationsCheckedAt": "2026-11-29T21:30:46.281Z"
     },
     {
       "id": "208584952",
@@ -2692,8 +2663,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:08:45.225Z",
-      "locationsCheckedAt": "2026-11-28T21:08:48.088Z"
+      "countsCheckedAt": "2026-11-29T21:30:54.140Z",
+      "locationsCheckedAt": "2026-11-29T21:30:56.484Z"
     },
     {
       "id": "14891",
@@ -2703,15 +2674,15 @@
       "available": 0,
       "holds": 28,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:08:52.813Z",
-      "locationsCheckedAt": "2026-11-28T21:08:55.907Z"
+      "countsCheckedAt": "2026-11-29T21:31:03.215Z",
+      "locationsCheckedAt": "2026-11-29T21:31:05.666Z"
     },
     {
       "id": "195790789",
       "recordId": "S246C1175615",
       "status": "ok",
       "copies": 8,
-      "available": 7,
+      "available": 8,
       "holds": 0,
       "availableCopies": [
         {
@@ -2731,6 +2702,10 @@
           "status": "In"
         },
         {
+          "location": "Greenwood Branch",
+          "status": "Not yet shelved"
+        },
+        {
           "location": "Magnolia Branch",
           "status": "In"
         },
@@ -2743,8 +2718,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:09:00.749Z",
-      "locationsCheckedAt": "2026-11-28T21:09:03.645Z"
+      "countsCheckedAt": "2026-11-29T21:31:11.895Z",
+      "locationsCheckedAt": "2026-11-29T21:31:14.198Z"
     },
     {
       "id": "55868456",
@@ -2754,8 +2729,8 @@
       "available": 0,
       "holds": 1,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:09:08.494Z",
-      "locationsCheckedAt": "2026-11-28T21:09:11.681Z"
+      "countsCheckedAt": "2026-11-29T21:31:20.151Z",
+      "locationsCheckedAt": "2026-11-29T21:31:23.440Z"
     },
     {
       "id": "36950075",
@@ -2765,8 +2740,8 @@
       "available": 0,
       "holds": 9,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:09:16.763Z",
-      "locationsCheckedAt": "2026-11-28T21:09:19.695Z"
+      "countsCheckedAt": "2026-11-29T21:31:29.222Z",
+      "locationsCheckedAt": "2026-11-29T21:31:32.188Z"
     },
     {
       "id": "36374016",
@@ -2781,8 +2756,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:09:24.201Z",
-      "locationsCheckedAt": "2026-11-28T21:09:27.119Z"
+      "countsCheckedAt": "2026-11-29T21:31:36.832Z",
+      "locationsCheckedAt": "2026-11-29T21:31:39.271Z"
     },
     {
       "id": "55303672",
@@ -2805,8 +2780,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:09:32.086Z",
-      "locationsCheckedAt": "2026-11-28T21:09:34.995Z"
+      "countsCheckedAt": "2026-11-29T21:31:43.965Z",
+      "locationsCheckedAt": "2026-11-29T21:31:46.587Z"
     },
     {
       "id": "34927828",
@@ -2814,17 +2789,17 @@
       "status": "ok",
       "copies": 20,
       "available": 0,
-      "holds": 37,
+      "holds": 36,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:09:40.202Z",
-      "locationsCheckedAt": "2026-11-28T21:09:42.977Z"
+      "countsCheckedAt": "2026-11-29T21:31:51.673Z",
+      "locationsCheckedAt": "2026-11-29T21:31:54.921Z"
     },
     {
       "id": "61423989",
       "recordId": "S246C1104057",
       "status": "ok",
       "copies": 19,
-      "available": 8,
+      "available": 7,
       "holds": 2,
       "availableCopies": [
         {
@@ -2833,10 +2808,6 @@
         },
         {
           "location": "Capitol Hill Branch",
-          "status": "In"
-        },
-        {
-          "location": "Central Library",
           "status": "In"
         },
         {
@@ -2860,8 +2831,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:09:47.447Z",
-      "locationsCheckedAt": "2026-11-28T21:09:50.285Z"
+      "countsCheckedAt": "2026-11-29T21:32:00.046Z",
+      "locationsCheckedAt": "2026-11-29T21:32:03.488Z"
     },
     {
       "id": "18775418",
@@ -2884,8 +2855,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:09:54.774Z",
-      "locationsCheckedAt": "2026-11-28T21:09:57.645Z"
+      "countsCheckedAt": "2026-11-29T21:32:07.983Z",
+      "locationsCheckedAt": "2026-11-29T21:32:10.429Z"
     },
     {
       "id": "45046690",
@@ -2893,7 +2864,7 @@
       "status": "ok",
       "copies": 8,
       "available": 6,
-      "holds": 0,
+      "holds": 1,
       "availableCopies": [
         {
           "location": "Central Library",
@@ -2920,8 +2891,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:10:02.124Z",
-      "locationsCheckedAt": "2026-11-28T21:10:05.593Z"
+      "countsCheckedAt": "2026-11-29T21:32:15.191Z",
+      "locationsCheckedAt": "2026-11-29T21:32:18.239Z"
     },
     {
       "id": "40538681",
@@ -2940,8 +2911,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:10:10.434Z",
-      "locationsCheckedAt": "2026-11-28T21:10:13.697Z"
+      "countsCheckedAt": "2026-11-29T21:32:22.860Z",
+      "locationsCheckedAt": "2026-11-29T21:32:25.461Z"
     },
     {
       "id": "8171378",
@@ -2951,8 +2922,8 @@
       "available": 0,
       "holds": 1,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:10:18.527Z",
-      "locationsCheckedAt": "2026-11-28T21:10:21.572Z"
+      "countsCheckedAt": "2026-11-29T21:32:29.975Z",
+      "locationsCheckedAt": "2026-11-29T21:32:32.680Z"
     },
     {
       "id": "62790909",
@@ -2971,8 +2942,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:10:26.110Z",
-      "locationsCheckedAt": "2026-11-28T21:10:29.591Z"
+      "countsCheckedAt": "2026-11-29T21:32:37.301Z",
+      "locationsCheckedAt": "2026-11-29T21:32:40.081Z"
     },
     {
       "id": "22245334",
@@ -2991,8 +2962,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:10:34.539Z",
-      "locationsCheckedAt": "2026-11-28T21:10:37.632Z"
+      "countsCheckedAt": "2026-11-29T21:32:44.607Z",
+      "locationsCheckedAt": "2026-11-29T21:32:47.170Z"
     },
     {
       "id": "392563",
@@ -3011,8 +2982,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:10:42.781Z",
-      "locationsCheckedAt": "2026-11-28T21:10:46.007Z"
+      "countsCheckedAt": "2026-11-29T21:32:51.772Z",
+      "locationsCheckedAt": "2026-11-29T21:32:54.578Z"
     },
     {
       "id": "29635590",
@@ -3031,8 +3002,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:10:50.599Z",
-      "locationsCheckedAt": "2026-11-28T21:10:53.860Z"
+      "countsCheckedAt": "2026-11-29T21:32:59.038Z",
+      "locationsCheckedAt": "2026-11-29T21:33:02.024Z"
     },
     {
       "id": "198276006",
@@ -3095,8 +3066,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:10:58.872Z",
-      "locationsCheckedAt": "2026-11-28T21:11:01.899Z"
+      "countsCheckedAt": "2026-11-29T21:33:06.579Z",
+      "locationsCheckedAt": "2026-11-29T21:33:09.483Z"
     },
     {
       "id": "62929342",
@@ -3155,21 +3126,17 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:11:07.198Z",
-      "locationsCheckedAt": "2026-11-28T21:11:10.068Z"
+      "countsCheckedAt": "2026-11-29T21:33:14.367Z",
+      "locationsCheckedAt": "2026-11-29T21:33:16.639Z"
     },
     {
       "id": "173754979",
       "recordId": "S246C1169119",
       "status": "ok",
-      "copies": 65,
-      "available": 9,
-      "holds": 4,
+      "copies": 64,
+      "available": 8,
+      "holds": 5,
       "availableCopies": [
-        {
-          "location": "Central Library",
-          "status": "In"
-        },
         {
           "location": "Central Library",
           "status": "In"
@@ -3203,8 +3170,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:11:14.658Z",
-      "locationsCheckedAt": "2026-11-28T21:11:17.730Z"
+      "countsCheckedAt": "2026-11-29T21:33:21.178Z",
+      "locationsCheckedAt": "2026-11-29T21:33:24.066Z"
     },
     {
       "id": "62039259",
@@ -3231,8 +3198,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:11:22.498Z",
-      "locationsCheckedAt": "2026-11-28T21:11:25.581Z"
+      "countsCheckedAt": "2026-11-29T21:33:28.495Z",
+      "locationsCheckedAt": "2026-11-29T21:33:30.762Z"
     },
     {
       "id": "31522415",
@@ -3251,8 +3218,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:11:30.203Z",
-      "locationsCheckedAt": "2026-11-28T21:11:33.067Z"
+      "countsCheckedAt": "2026-11-29T21:33:35.244Z",
+      "locationsCheckedAt": "2026-11-29T21:33:38.133Z"
     },
     {
       "id": "195177497",
@@ -3283,17 +3250,21 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:11:37.669Z",
-      "locationsCheckedAt": "2026-11-28T21:11:40.811Z"
+      "countsCheckedAt": "2026-11-29T21:33:42.753Z",
+      "locationsCheckedAt": "2026-11-29T21:33:45.812Z"
     },
     {
       "id": "199798179",
       "recordId": "S246C1182054",
       "status": "ok",
       "copies": 44,
-      "available": 4,
-      "holds": 0,
+      "available": 5,
+      "holds": 2,
       "availableCopies": [
+        {
+          "location": "Ballard Branch",
+          "status": "Not yet shelved"
+        },
         {
           "location": "Lake City Branch",
           "status": "In"
@@ -3311,23 +3282,19 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:11:45.467Z",
-      "locationsCheckedAt": "2026-11-28T21:11:48.623Z"
+      "countsCheckedAt": "2026-11-29T21:33:51.397Z",
+      "locationsCheckedAt": "2026-11-29T21:33:55.309Z"
     },
     {
       "id": "50892360",
       "recordId": "S246C936936",
       "status": "ok",
       "copies": 18,
-      "available": 5,
+      "available": 4,
       "holds": 0,
       "availableCopies": [
         {
           "location": "Beacon Hill Branch",
-          "status": "Not yet shelved"
-        },
-        {
-          "location": "Central Library",
           "status": "Not yet shelved"
         },
         {
@@ -3343,19 +3310,15 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:11:53.214Z",
-      "locationsCheckedAt": "2026-11-28T21:11:56.139Z"
+      "countsCheckedAt": "2026-11-29T21:33:59.793Z",
+      "locationsCheckedAt": "2026-11-29T21:34:02.606Z"
     },
     {
       "id": "28251250",
       "recordId": "S246C217714",
-      "status": "ok",
-      "copies": 5,
-      "available": 0,
-      "holds": 1,
-      "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:12:00.648Z",
-      "locationsCheckedAt": "2026-11-28T21:12:03.439Z"
+      "status": "error",
+      "error": "SPL navigation failed (500).",
+      "checkedAt": "2026-11-29T21:34:06.160Z"
     },
     {
       "id": "60784614",
@@ -3374,8 +3337,8 @@
           "status": "Not yet shelved"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:12:08.156Z",
-      "locationsCheckedAt": "2026-11-28T21:12:11.192Z"
+      "countsCheckedAt": "2026-11-29T21:34:10.727Z",
+      "locationsCheckedAt": "2026-11-29T21:34:13.042Z"
     },
     {
       "id": "63946826",
@@ -3394,8 +3357,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:12:16.119Z",
-      "locationsCheckedAt": "2026-11-28T21:12:19.151Z"
+      "countsCheckedAt": "2026-11-29T21:34:17.800Z",
+      "locationsCheckedAt": "2026-11-29T21:34:20.158Z"
     },
     {
       "id": "61966364",
@@ -3474,8 +3437,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:12:23.966Z",
-      "locationsCheckedAt": "2026-11-28T21:12:27.044Z"
+      "countsCheckedAt": "2026-11-29T21:34:24.614Z",
+      "locationsCheckedAt": "2026-11-29T21:34:27.432Z"
     },
     {
       "id": "60657589",
@@ -3485,15 +3448,15 @@
       "available": 0,
       "holds": 4,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:12:31.739Z",
-      "locationsCheckedAt": "2026-11-28T21:12:34.656Z"
+      "countsCheckedAt": "2026-11-29T21:34:32.311Z",
+      "locationsCheckedAt": "2026-11-29T21:34:34.973Z"
     },
     {
       "id": "122993405",
       "recordId": "S246C1150504",
       "status": "ok",
       "copies": 13,
-      "available": 11,
+      "available": 12,
       "holds": 0,
       "availableCopies": [
         {
@@ -3529,6 +3492,10 @@
           "status": "In"
         },
         {
+          "location": "High Point Branch",
+          "status": "Not yet shelved"
+        },
+        {
           "location": "Northeast Branch",
           "status": "In"
         },
@@ -3541,8 +3508,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:12:39.482Z",
-      "locationsCheckedAt": "2026-11-28T21:12:42.476Z"
+      "countsCheckedAt": "2026-11-29T21:34:39.853Z",
+      "locationsCheckedAt": "2026-11-29T21:34:42.160Z"
     },
     {
       "id": "66933",
@@ -3552,8 +3519,8 @@
       "available": 0,
       "holds": 1,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:12:46.991Z",
-      "locationsCheckedAt": "2026-11-28T21:12:49.928Z"
+      "countsCheckedAt": "2026-11-29T21:34:46.569Z",
+      "locationsCheckedAt": "2026-11-29T21:34:48.814Z"
     },
     {
       "id": "59721793",
@@ -3561,7 +3528,7 @@
       "status": "ok",
       "copies": 13,
       "available": 9,
-      "holds": 1,
+      "holds": 0,
       "availableCopies": [
         {
           "location": "Beacon Hill Branch",
@@ -3600,8 +3567,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:12:54.622Z",
-      "locationsCheckedAt": "2026-11-28T21:12:57.622Z"
+      "countsCheckedAt": "2026-11-29T21:34:53.277Z",
+      "locationsCheckedAt": "2026-11-29T21:34:55.580Z"
     },
     {
       "id": "71872930",
@@ -3609,10 +3576,10 @@
       "status": "ok",
       "copies": 29,
       "available": 0,
-      "holds": 35,
+      "holds": 37,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:13:02.272Z",
-      "locationsCheckedAt": "2026-11-28T21:13:05.304Z"
+      "countsCheckedAt": "2026-11-29T21:35:00.792Z",
+      "locationsCheckedAt": "2026-11-29T21:35:04.097Z"
     },
     {
       "id": "85323183",
@@ -3639,8 +3606,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:13:10.067Z",
-      "locationsCheckedAt": "2026-11-28T21:13:13.080Z"
+      "countsCheckedAt": "2026-11-29T21:35:08.955Z",
+      "locationsCheckedAt": "2026-11-29T21:35:11.989Z"
     },
     {
       "id": "61796648",
@@ -3667,8 +3634,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:13:17.690Z",
-      "locationsCheckedAt": "2026-11-28T21:13:20.653Z"
+      "countsCheckedAt": "2026-11-29T21:35:16.418Z",
+      "locationsCheckedAt": "2026-11-29T21:35:18.764Z"
     },
     {
       "id": "49878332",
@@ -3687,8 +3654,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:13:25.308Z",
-      "locationsCheckedAt": "2026-11-28T21:13:28.234Z"
+      "countsCheckedAt": "2026-11-29T21:35:23.402Z",
+      "locationsCheckedAt": "2026-11-29T21:35:25.814Z"
     },
     {
       "id": "65678550",
@@ -3696,11 +3663,15 @@
       "status": "ok",
       "copies": 32,
       "available": 9,
-      "holds": 0,
+      "holds": 2,
       "availableCopies": [
         {
           "location": "Central Library",
           "status": "In"
+        },
+        {
+          "location": "High Point Branch",
+          "status": "Not yet shelved"
         },
         {
           "location": "Lake City Branch",
@@ -3708,10 +3679,6 @@
         },
         {
           "location": "NewHolly Branch",
-          "status": "In"
-        },
-        {
-          "location": "Northeast Branch",
           "status": "In"
         },
         {
@@ -3735,8 +3702,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:13:32.931Z",
-      "locationsCheckedAt": "2026-11-28T21:13:36.245Z"
+      "countsCheckedAt": "2026-11-29T21:35:30.266Z",
+      "locationsCheckedAt": "2026-11-29T21:35:33.236Z"
     },
     {
       "id": "31670196",
@@ -3751,8 +3718,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:13:41.023Z",
-      "locationsCheckedAt": "2026-11-28T21:13:44.135Z"
+      "countsCheckedAt": "2026-11-29T21:35:37.790Z",
+      "locationsCheckedAt": "2026-11-29T21:35:40.163Z"
     },
     {
       "id": "38474",
@@ -3760,10 +3727,10 @@
       "status": "ok",
       "copies": 2,
       "available": 0,
-      "holds": 6,
+      "holds": 5,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:13:49.331Z",
-      "locationsCheckedAt": "2026-11-28T21:13:52.740Z"
+      "countsCheckedAt": "2026-11-29T21:35:44.704Z",
+      "locationsCheckedAt": "2026-11-29T21:35:47.209Z"
     },
     {
       "id": "61399138",
@@ -3794,8 +3761,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:13:57.526Z",
-      "locationsCheckedAt": "2026-11-28T21:14:00.515Z"
+      "countsCheckedAt": "2026-11-29T21:35:52.256Z",
+      "locationsCheckedAt": "2026-11-29T21:35:55.188Z"
     },
     {
       "id": "62926938",
@@ -3814,8 +3781,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:14:05.455Z",
-      "locationsCheckedAt": "2026-11-28T21:14:08.709Z"
+      "countsCheckedAt": "2026-11-29T21:35:59.957Z",
+      "locationsCheckedAt": "2026-11-29T21:36:02.857Z"
     },
     {
       "id": "15839976",
@@ -3823,10 +3790,10 @@
       "status": "ok",
       "copies": 26,
       "available": 0,
-      "holds": 158,
+      "holds": 159,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:14:13.618Z",
-      "locationsCheckedAt": "2026-11-28T21:14:16.766Z"
+      "countsCheckedAt": "2026-11-29T21:36:07.410Z",
+      "locationsCheckedAt": "2026-11-29T21:36:10.249Z"
     },
     {
       "id": "43263680",
@@ -3834,10 +3801,10 @@
       "status": "ok",
       "copies": 14,
       "available": 0,
-      "holds": 19,
+      "holds": 18,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:14:21.825Z",
-      "locationsCheckedAt": "2026-11-28T21:14:24.807Z"
+      "countsCheckedAt": "2026-11-29T21:36:14.737Z",
+      "locationsCheckedAt": "2026-11-29T21:36:17.033Z"
     },
     {
       "id": "53968496",
@@ -3847,8 +3814,8 @@
       "available": 0,
       "holds": 2,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:14:29.697Z",
-      "locationsCheckedAt": "2026-11-28T21:14:32.833Z"
+      "countsCheckedAt": "2026-11-29T21:36:21.633Z",
+      "locationsCheckedAt": "2026-11-29T21:36:24.028Z"
     },
     {
       "id": "53921926",
@@ -3858,8 +3825,8 @@
       "available": 0,
       "holds": 5,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:14:38.001Z",
-      "locationsCheckedAt": "2026-11-28T21:14:41.395Z"
+      "countsCheckedAt": "2026-11-29T21:36:28.559Z",
+      "locationsCheckedAt": "2026-11-29T21:36:31.384Z"
     },
     {
       "id": "63325333",
@@ -3869,8 +3836,8 @@
       "available": 0,
       "holds": 0,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:14:46.326Z",
-      "locationsCheckedAt": "2026-11-28T21:14:49.456Z"
+      "countsCheckedAt": "2026-11-29T21:36:35.866Z",
+      "locationsCheckedAt": "2026-11-29T21:36:38.324Z"
     },
     {
       "id": "36442813",
@@ -3880,8 +3847,8 @@
       "available": 0,
       "holds": 0,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:14:54.865Z",
-      "locationsCheckedAt": "2026-11-28T21:14:58.216Z"
+      "countsCheckedAt": "2026-11-29T21:36:43.120Z",
+      "locationsCheckedAt": "2026-11-29T21:36:45.466Z"
     },
     {
       "id": "11094651",
@@ -3900,8 +3867,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:15:03.306Z",
-      "locationsCheckedAt": "2026-11-28T21:15:06.387Z"
+      "countsCheckedAt": "2026-11-29T21:36:50.684Z",
+      "locationsCheckedAt": "2026-11-29T21:36:53.466Z"
     },
     {
       "id": "134218",
@@ -3916,8 +3883,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:15:12.019Z",
-      "locationsCheckedAt": "2026-11-28T21:15:15.275Z"
+      "countsCheckedAt": "2026-11-29T21:36:58.049Z",
+      "locationsCheckedAt": "2026-11-29T21:37:00.901Z"
     },
     {
       "id": "17994",
@@ -3936,19 +3903,19 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:15:20.110Z",
-      "locationsCheckedAt": "2026-11-28T21:15:23.988Z"
+      "countsCheckedAt": "2026-11-29T21:37:05.683Z",
+      "locationsCheckedAt": "2026-11-29T21:37:08.752Z"
     },
     {
       "id": "124950295",
       "recordId": "S246C1197928",
       "status": "ok",
-      "copies": 1,
+      "copies": 2,
       "available": 0,
       "holds": 1,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:15:29.060Z",
-      "locationsCheckedAt": "2026-11-28T21:15:32.280Z"
+      "countsCheckedAt": "2026-11-29T21:37:13.646Z",
+      "locationsCheckedAt": "2026-11-29T21:37:16.768Z"
     },
     {
       "id": "60714999",
@@ -3979,31 +3946,36 @@
           "status": "In"
         },
         {
-          "location": "Magnolia Branch",
-          "status": "In"
-        },
-        {
           "location": "Rainier Beach Branch",
           "status": "Not yet shelved"
         },
         {
           "location": "Southwest Branch",
           "status": "In"
+        },
+        {
+          "location": "Wallingford Branch",
+          "status": "Not yet shelved"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:15:38.990Z",
-      "locationsCheckedAt": "2026-11-28T21:15:42.285Z"
+      "countsCheckedAt": "2026-11-29T21:37:21.200Z",
+      "locationsCheckedAt": "2026-11-29T21:37:24.318Z"
     },
     {
       "id": "45100",
       "recordId": "S246C1169745",
       "status": "ok",
       "copies": 8,
-      "available": 0,
+      "available": 1,
       "holds": 0,
-      "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:15:47.294Z",
-      "locationsCheckedAt": "2026-11-28T21:15:50.480Z"
+      "availableCopies": [
+        {
+          "location": "Lake City Branch",
+          "status": "Not yet shelved"
+        }
+      ],
+      "countsCheckedAt": "2026-11-29T21:37:28.906Z",
+      "locationsCheckedAt": "2026-11-29T21:37:31.756Z"
     },
     {
       "id": "62031",
@@ -4022,23 +3994,19 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:15:55.246Z",
-      "locationsCheckedAt": "2026-11-28T21:15:58.426Z"
+      "countsCheckedAt": "2026-11-29T21:37:36.431Z",
+      "locationsCheckedAt": "2026-11-29T21:37:38.664Z"
     },
     {
       "id": "27774758",
       "recordId": "S246C640120",
       "status": "ok",
       "copies": 10,
-      "available": 5,
+      "available": 4,
       "holds": 1,
       "availableCopies": [
         {
           "location": "Capitol Hill Branch",
-          "status": "In"
-        },
-        {
-          "location": "Central Library",
           "status": "In"
         },
         {
@@ -4047,23 +4015,23 @@
         },
         {
           "location": "High Point Branch",
-          "status": "Not yet shelved"
+          "status": "In"
         },
         {
           "location": "Northgate Branch",
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:16:03.304Z",
-      "locationsCheckedAt": "2026-11-28T21:16:06.751Z"
+      "countsCheckedAt": "2026-11-29T21:37:43.195Z",
+      "locationsCheckedAt": "2026-11-29T21:37:45.644Z"
     },
     {
       "id": "60784546",
       "recordId": "S246C1120360",
       "status": "ok",
       "copies": 14,
-      "available": 9,
-      "holds": 0,
+      "available": 8,
+      "holds": 2,
       "availableCopies": [
         {
           "location": "Beacon Hill Branch",
@@ -4075,7 +4043,7 @@
         },
         {
           "location": "Columbia Branch",
-          "status": "Not yet shelved"
+          "status": "In"
         },
         {
           "location": "Douglass-Truth Branch",
@@ -4096,14 +4064,10 @@
         {
           "location": "South Park Branch",
           "status": "In"
-        },
-        {
-          "location": "Wallingford Branch",
-          "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:16:11.966Z",
-      "locationsCheckedAt": "2026-11-28T21:16:15.906Z"
+      "countsCheckedAt": "2026-11-29T21:37:50.244Z",
+      "locationsCheckedAt": "2026-11-29T21:37:52.503Z"
     },
     {
       "id": "61431922",
@@ -4113,8 +4077,8 @@
       "available": 0,
       "holds": 9,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:16:21.099Z",
-      "locationsCheckedAt": "2026-11-28T21:16:24.139Z"
+      "countsCheckedAt": "2026-11-29T21:37:57.490Z",
+      "locationsCheckedAt": "2026-11-29T21:38:00.291Z"
     },
     {
       "id": "49826643",
@@ -4124,8 +4088,8 @@
       "available": 0,
       "holds": 1,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:16:29.221Z",
-      "locationsCheckedAt": "2026-11-28T21:16:32.849Z"
+      "countsCheckedAt": "2026-11-29T21:38:05.394Z",
+      "locationsCheckedAt": "2026-11-29T21:38:07.699Z"
     },
     {
       "id": "61612864",
@@ -4135,28 +4099,24 @@
       "available": 0,
       "holds": 2,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:16:38.361Z",
-      "locationsCheckedAt": "2026-11-28T21:16:41.610Z"
+      "countsCheckedAt": "2026-11-29T21:38:12.200Z",
+      "locationsCheckedAt": "2026-11-29T21:38:14.438Z"
     },
     {
       "id": "36692478",
       "recordId": "S246C778615",
       "status": "ok",
       "copies": 15,
-      "available": 2,
+      "available": 1,
       "holds": 2,
       "availableCopies": [
         {
           "location": "High Point Branch",
           "status": "In"
-        },
-        {
-          "location": "Lake City Branch",
-          "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:16:46.589Z",
-      "locationsCheckedAt": "2026-11-28T21:16:49.788Z"
+      "countsCheckedAt": "2026-11-29T21:38:18.980Z",
+      "locationsCheckedAt": "2026-11-29T21:38:21.289Z"
     },
     {
       "id": "43459659",
@@ -4175,8 +4135,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:16:55.343Z",
-      "locationsCheckedAt": "2026-11-28T21:16:58.494Z"
+      "countsCheckedAt": "2026-11-29T21:38:25.613Z",
+      "locationsCheckedAt": "2026-11-29T21:38:28.293Z"
     },
     {
       "id": "58437788",
@@ -4191,8 +4151,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:17:03.265Z",
-      "locationsCheckedAt": "2026-11-28T21:17:06.645Z"
+      "countsCheckedAt": "2026-11-29T21:38:32.967Z",
+      "locationsCheckedAt": "2026-11-29T21:38:35.240Z"
     },
     {
       "id": "20758104",
@@ -4215,8 +4175,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:17:12.245Z",
-      "locationsCheckedAt": "2026-11-28T21:17:15.347Z"
+      "countsCheckedAt": "2026-11-29T21:38:40.591Z",
+      "locationsCheckedAt": "2026-11-29T21:38:45.044Z"
     },
     {
       "id": "65213204",
@@ -4259,8 +4219,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:17:20.352Z",
-      "locationsCheckedAt": "2026-11-28T21:17:24.002Z"
+      "countsCheckedAt": "2026-11-29T21:38:50.484Z",
+      "locationsCheckedAt": "2026-11-29T21:38:53.205Z"
     },
     {
       "id": "40163119",
@@ -4268,10 +4228,10 @@
       "status": "ok",
       "copies": 24,
       "available": 0,
-      "holds": 89,
+      "holds": 90,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:17:28.756Z",
-      "locationsCheckedAt": "2026-11-28T21:17:31.855Z"
+      "countsCheckedAt": "2026-11-29T21:38:59.385Z",
+      "locationsCheckedAt": "2026-11-29T21:39:02.629Z"
     },
     {
       "id": "37570595",
@@ -4322,8 +4282,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:17:36.959Z",
-      "locationsCheckedAt": "2026-11-28T21:17:40.228Z"
+      "countsCheckedAt": "2026-11-29T21:39:07.364Z",
+      "locationsCheckedAt": "2026-11-29T21:39:09.957Z"
     },
     {
       "id": "56179360",
@@ -4331,10 +4291,10 @@
       "status": "ok",
       "copies": 4,
       "available": 0,
-      "holds": 1,
+      "holds": 2,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:17:45.193Z",
-      "locationsCheckedAt": "2026-11-28T21:17:48.608Z"
+      "countsCheckedAt": "2026-11-29T21:39:14.834Z",
+      "locationsCheckedAt": "2026-11-29T21:39:17.770Z"
     },
     {
       "id": "48614638",
@@ -4361,8 +4321,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:17:53.168Z",
-      "locationsCheckedAt": "2026-11-28T21:17:56.627Z"
+      "countsCheckedAt": "2026-11-29T21:39:22.774Z",
+      "locationsCheckedAt": "2026-11-29T21:39:25.012Z"
     },
     {
       "id": "52692515",
@@ -4370,10 +4330,10 @@
       "status": "ok",
       "copies": 1,
       "available": 0,
-      "holds": 4,
+      "holds": 3,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:18:01.846Z",
-      "locationsCheckedAt": "2026-11-28T21:18:04.955Z"
+      "countsCheckedAt": "2026-11-29T21:39:29.635Z",
+      "locationsCheckedAt": "2026-11-29T21:39:32.112Z"
     },
     {
       "id": "158674",
@@ -4383,8 +4343,8 @@
       "available": 0,
       "holds": 2,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:18:09.586Z",
-      "locationsCheckedAt": "2026-11-28T21:18:12.523Z"
+      "countsCheckedAt": "2026-11-29T21:39:36.491Z",
+      "locationsCheckedAt": "2026-11-29T21:39:38.733Z"
     },
     {
       "id": "45304101",
@@ -4394,8 +4354,8 @@
       "available": 0,
       "holds": 28,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:18:17.407Z",
-      "locationsCheckedAt": "2026-11-28T21:18:20.526Z"
+      "countsCheckedAt": "2026-11-29T21:39:43.102Z",
+      "locationsCheckedAt": "2026-11-29T21:39:45.291Z"
     },
     {
       "id": "15997",
@@ -4418,8 +4378,8 @@
           "status": "Not yet shelved"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:18:25.338Z",
-      "locationsCheckedAt": "2026-11-28T21:18:28.290Z"
+      "countsCheckedAt": "2026-11-29T21:39:49.886Z",
+      "locationsCheckedAt": "2026-11-29T21:39:53.387Z"
     },
     {
       "id": "79550",
@@ -4429,8 +4389,8 @@
       "available": 0,
       "holds": 14,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:18:33.920Z",
-      "locationsCheckedAt": "2026-11-28T21:18:37.025Z"
+      "countsCheckedAt": "2026-11-29T21:40:00.384Z",
+      "locationsCheckedAt": "2026-11-29T21:40:03.213Z"
     },
     {
       "id": "35888337",
@@ -4449,8 +4409,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:18:42.017Z",
-      "locationsCheckedAt": "2026-11-28T21:18:45.797Z"
+      "countsCheckedAt": "2026-11-29T21:40:09.306Z",
+      "locationsCheckedAt": "2026-11-29T21:40:12.498Z"
     },
     {
       "id": "40599469",
@@ -4465,35 +4425,39 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:18:50.824Z",
-      "locationsCheckedAt": "2026-11-28T21:18:53.865Z"
+      "countsCheckedAt": "2026-11-29T21:40:17.696Z",
+      "locationsCheckedAt": "2026-11-29T21:40:20.469Z"
     },
     {
       "id": "16328",
       "recordId": "S246C1081271",
       "status": "ok",
-      "copies": 9,
+      "copies": 8,
       "available": 0,
       "holds": 8,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:18:59.150Z",
-      "locationsCheckedAt": "2026-11-28T21:19:02.265Z"
+      "countsCheckedAt": "2026-11-29T21:40:25.290Z",
+      "locationsCheckedAt": "2026-11-29T21:40:27.529Z"
     },
     {
       "id": "16297",
       "recordId": "S246C549047",
       "status": "ok",
       "copies": 4,
-      "available": 1,
+      "available": 2,
       "holds": 0,
       "availableCopies": [
         {
           "location": "Lake City Branch",
           "status": "In"
+        },
+        {
+          "location": "Queen Anne Branch",
+          "status": "Not yet shelved"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:19:07.014Z",
-      "locationsCheckedAt": "2026-11-28T21:19:10.058Z"
+      "countsCheckedAt": "2026-11-29T21:40:32.187Z",
+      "locationsCheckedAt": "2026-11-29T21:40:35.009Z"
     },
     {
       "id": "50033",
@@ -4503,8 +4467,8 @@
       "available": 0,
       "holds": 2,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:19:14.850Z",
-      "locationsCheckedAt": "2026-11-28T21:19:18.093Z"
+      "countsCheckedAt": "2026-11-29T21:40:39.642Z",
+      "locationsCheckedAt": "2026-11-29T21:40:42.526Z"
     },
     {
       "id": "340537",
@@ -4523,8 +4487,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:19:22.811Z",
-      "locationsCheckedAt": "2026-11-28T21:19:26.129Z"
+      "countsCheckedAt": "2026-11-29T21:40:47.114Z",
+      "locationsCheckedAt": "2026-11-29T21:40:49.314Z"
     },
     {
       "id": "62080151",
@@ -4547,8 +4511,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:19:31.099Z",
-      "locationsCheckedAt": "2026-11-28T21:19:34.609Z"
+      "countsCheckedAt": "2026-11-29T21:40:53.916Z",
+      "locationsCheckedAt": "2026-11-29T21:40:56.294Z"
     },
     {
       "id": "61340227",
@@ -4571,8 +4535,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:19:40.042Z",
-      "locationsCheckedAt": "2026-11-28T21:19:43.101Z"
+      "countsCheckedAt": "2026-11-29T21:41:00.998Z",
+      "locationsCheckedAt": "2026-11-29T21:41:03.854Z"
     },
     {
       "id": "61108472",
@@ -4611,8 +4575,8 @@
           "status": "Not yet shelved"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:19:48.158Z",
-      "locationsCheckedAt": "2026-11-28T21:19:51.235Z"
+      "countsCheckedAt": "2026-11-29T21:41:08.485Z",
+      "locationsCheckedAt": "2026-11-29T21:41:11.016Z"
     },
     {
       "id": "35068705",
@@ -4620,26 +4584,17 @@
       "status": "ok",
       "copies": 13,
       "available": 0,
-      "holds": 21,
+      "holds": 20,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:19:56.215Z",
-      "locationsCheckedAt": "2026-11-28T21:19:59.414Z"
+      "countsCheckedAt": "2026-11-29T21:41:15.763Z",
+      "locationsCheckedAt": "2026-11-29T21:41:18.628Z"
     },
     {
       "id": "58890783",
       "recordId": "S246C1068084",
-      "status": "ok",
-      "copies": 11,
-      "available": 1,
-      "holds": 1,
-      "availableCopies": [
-        {
-          "location": "Broadview Branch",
-          "status": "In"
-        }
-      ],
-      "countsCheckedAt": "2026-11-28T21:20:04.657Z",
-      "locationsCheckedAt": "2026-11-28T21:20:08.029Z"
+      "status": "error",
+      "error": "Contradictory availability labels.",
+      "checkedAt": "2026-11-29T21:41:28.775Z"
     },
     {
       "id": "8682",
@@ -4654,8 +4609,8 @@
           "status": "Not yet shelved"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:20:13.663Z",
-      "locationsCheckedAt": "2026-11-28T21:20:17.069Z"
+      "countsCheckedAt": "2026-11-29T21:41:34.108Z",
+      "locationsCheckedAt": "2026-11-29T21:41:36.574Z"
     },
     {
       "id": "30199414",
@@ -4670,8 +4625,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:20:21.926Z",
-      "locationsCheckedAt": "2026-11-28T21:20:25.130Z"
+      "countsCheckedAt": "2026-11-29T21:41:43.572Z",
+      "locationsCheckedAt": "2026-11-29T21:41:45.961Z"
     },
     {
       "id": "58527403",
@@ -4690,8 +4645,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:20:31.154Z",
-      "locationsCheckedAt": "2026-11-28T21:20:34.568Z"
+      "countsCheckedAt": "2026-11-29T21:41:51.651Z",
+      "locationsCheckedAt": "2026-11-29T21:41:54.015Z"
     },
     {
       "id": "61049",
@@ -4699,10 +4654,10 @@
       "status": "ok",
       "copies": 26,
       "available": 0,
-      "holds": 121,
+      "holds": 122,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:20:39.302Z",
-      "locationsCheckedAt": "2026-11-28T21:20:42.318Z"
+      "countsCheckedAt": "2026-11-29T21:41:59.676Z",
+      "locationsCheckedAt": "2026-11-29T21:42:02.486Z"
     },
     {
       "id": "58386745",
@@ -4725,27 +4680,19 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:20:47.636Z",
-      "locationsCheckedAt": "2026-11-28T21:20:50.774Z"
+      "countsCheckedAt": "2026-11-29T21:42:06.989Z",
+      "locationsCheckedAt": "2026-11-29T21:42:09.455Z"
     },
     {
       "id": "62919394",
       "recordId": "S246C1131554",
       "status": "ok",
       "copies": 11,
-      "available": 8,
+      "available": 6,
       "holds": 2,
       "availableCopies": [
         {
           "location": "Broadview Branch",
-          "status": "In"
-        },
-        {
-          "location": "Central Library",
-          "status": "In"
-        },
-        {
-          "location": "Central Library",
           "status": "In"
         },
         {
@@ -4769,19 +4716,23 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:20:55.604Z",
-      "locationsCheckedAt": "2026-11-28T21:20:58.676Z"
+      "countsCheckedAt": "2026-11-29T21:42:13.998Z",
+      "locationsCheckedAt": "2026-11-29T21:42:16.889Z"
     },
     {
       "id": "58659343",
       "recordId": "S246C1064104",
       "status": "ok",
       "copies": 14,
-      "available": 4,
+      "available": 5,
       "holds": 0,
       "availableCopies": [
         {
           "location": "Capitol Hill Branch",
+          "status": "Not yet shelved"
+        },
+        {
+          "location": "Columbia Branch",
           "status": "Not yet shelved"
         },
         {
@@ -4797,8 +4748,8 @@
           "status": "Not yet shelved"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:21:03.806Z",
-      "locationsCheckedAt": "2026-11-28T21:21:06.749Z"
+      "countsCheckedAt": "2026-11-29T21:42:21.437Z",
+      "locationsCheckedAt": "2026-11-29T21:42:24.385Z"
     },
     {
       "id": "61237011",
@@ -4817,8 +4768,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:21:11.701Z",
-      "locationsCheckedAt": "2026-11-28T21:21:14.718Z"
+      "countsCheckedAt": "2026-11-29T21:42:28.834Z",
+      "locationsCheckedAt": "2026-11-29T21:42:32.280Z"
     },
     {
       "id": "31409135",
@@ -4845,8 +4796,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:21:19.639Z",
-      "locationsCheckedAt": "2026-11-28T21:21:22.859Z"
+      "countsCheckedAt": "2026-11-29T21:42:36.745Z",
+      "locationsCheckedAt": "2026-11-29T21:42:39.782Z"
     },
     {
       "id": "62337617",
@@ -4861,8 +4812,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:21:27.745Z",
-      "locationsCheckedAt": "2026-11-28T21:21:30.752Z"
+      "countsCheckedAt": "2026-11-29T21:42:44.262Z",
+      "locationsCheckedAt": "2026-11-29T21:42:46.654Z"
     },
     {
       "id": "61387972",
@@ -4889,8 +4840,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:21:35.740Z",
-      "locationsCheckedAt": "2026-11-28T21:21:39.023Z"
+      "countsCheckedAt": "2026-11-29T21:42:51.729Z",
+      "locationsCheckedAt": "2026-11-29T21:42:54.151Z"
     },
     {
       "id": "60784308",
@@ -4945,8 +4896,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:21:43.587Z",
-      "locationsCheckedAt": "2026-11-28T21:21:46.448Z"
+      "countsCheckedAt": "2026-11-29T21:42:59.111Z",
+      "locationsCheckedAt": "2026-11-29T21:43:02.089Z"
     },
     {
       "id": "60194141",
@@ -5029,8 +4980,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:21:50.917Z",
-      "locationsCheckedAt": "2026-11-28T21:21:53.743Z"
+      "countsCheckedAt": "2026-11-29T21:43:06.796Z",
+      "locationsCheckedAt": "2026-11-29T21:43:09.386Z"
     },
     {
       "id": "59432505",
@@ -5053,8 +5004,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:21:58.358Z",
-      "locationsCheckedAt": "2026-11-28T21:22:02.100Z"
+      "countsCheckedAt": "2026-11-29T21:43:15.198Z",
+      "locationsCheckedAt": "2026-11-29T21:43:17.665Z"
     },
     {
       "id": "59807975",
@@ -5093,8 +5044,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:22:06.803Z",
-      "locationsCheckedAt": "2026-11-28T21:22:09.903Z"
+      "countsCheckedAt": "2026-11-29T21:43:23.266Z",
+      "locationsCheckedAt": "2026-11-29T21:43:26.545Z"
     },
     {
       "id": "10054335",
@@ -5102,10 +5053,10 @@
       "status": "ok",
       "copies": 1,
       "available": 0,
-      "holds": 3,
+      "holds": 4,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:22:14.843Z",
-      "locationsCheckedAt": "2026-11-28T21:22:17.953Z"
+      "countsCheckedAt": "2026-11-29T21:43:33.232Z",
+      "locationsCheckedAt": "2026-11-29T21:43:35.492Z"
     },
     {
       "id": "61189711",
@@ -5132,8 +5083,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:22:22.937Z",
-      "locationsCheckedAt": "2026-11-28T21:22:26.153Z"
+      "countsCheckedAt": "2026-11-29T21:43:41.287Z",
+      "locationsCheckedAt": "2026-11-29T21:43:44.076Z"
     },
     {
       "id": "32569560",
@@ -5156,8 +5107,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:22:31.391Z",
-      "locationsCheckedAt": "2026-11-28T21:22:34.563Z"
+      "countsCheckedAt": "2026-11-29T21:43:49.046Z",
+      "locationsCheckedAt": "2026-11-29T21:43:51.365Z"
     },
     {
       "id": "40916679",
@@ -5167,8 +5118,8 @@
       "available": 0,
       "holds": 1,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:22:39.525Z",
-      "locationsCheckedAt": "2026-11-28T21:22:42.579Z"
+      "countsCheckedAt": "2026-11-29T21:43:56.210Z",
+      "locationsCheckedAt": "2026-11-29T21:43:58.611Z"
     },
     {
       "id": "59149236",
@@ -5199,8 +5150,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:22:47.242Z",
-      "locationsCheckedAt": "2026-11-28T21:22:50.125Z"
+      "countsCheckedAt": "2026-11-29T21:44:03.436Z",
+      "locationsCheckedAt": "2026-11-29T21:44:05.793Z"
     },
     {
       "id": "60206505",
@@ -5231,8 +5182,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:22:54.865Z",
-      "locationsCheckedAt": "2026-11-28T21:22:57.759Z"
+      "countsCheckedAt": "2026-11-29T21:44:10.336Z",
+      "locationsCheckedAt": "2026-11-29T21:44:12.712Z"
     },
     {
       "id": "166997",
@@ -5242,8 +5193,8 @@
       "available": 0,
       "holds": 132,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:23:03.016Z",
-      "locationsCheckedAt": "2026-11-28T21:23:06.331Z"
+      "countsCheckedAt": "2026-11-29T21:44:17.448Z",
+      "locationsCheckedAt": "2026-11-29T21:44:20.359Z"
     },
     {
       "id": "11298",
@@ -5253,8 +5204,8 @@
       "available": 0,
       "holds": 2,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:23:12.027Z",
-      "locationsCheckedAt": "2026-11-28T21:23:15.395Z"
+      "countsCheckedAt": "2026-11-29T21:44:24.991Z",
+      "locationsCheckedAt": "2026-11-29T21:44:28.092Z"
     },
     {
       "id": "55649652",
@@ -5273,21 +5224,17 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:23:20.965Z",
-      "locationsCheckedAt": "2026-11-28T21:23:24.187Z"
+      "countsCheckedAt": "2026-11-29T21:44:32.637Z",
+      "locationsCheckedAt": "2026-11-29T21:44:35.019Z"
     },
     {
       "id": "60353768",
       "recordId": "S246C1075051",
       "status": "ok",
       "copies": 20,
-      "available": 9,
+      "available": 8,
       "holds": 0,
       "availableCopies": [
-        {
-          "location": "Broadview Branch",
-          "status": "In"
-        },
         {
           "location": "International District/Chinatown Branch",
           "status": "In"
@@ -5321,8 +5268,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:23:29.614Z",
-      "locationsCheckedAt": "2026-11-28T21:23:33.093Z"
+      "countsCheckedAt": "2026-11-29T21:44:39.680Z",
+      "locationsCheckedAt": "2026-11-29T21:44:41.955Z"
     },
     {
       "id": "61272658",
@@ -5345,8 +5292,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:23:37.672Z",
-      "locationsCheckedAt": "2026-11-28T21:23:40.565Z"
+      "countsCheckedAt": "2026-11-29T21:44:46.589Z",
+      "locationsCheckedAt": "2026-11-29T21:44:48.932Z"
     },
     {
       "id": "35796008",
@@ -5369,8 +5316,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:23:45.376Z",
-      "locationsCheckedAt": "2026-11-28T21:23:48.679Z"
+      "countsCheckedAt": "2026-11-29T21:44:53.629Z",
+      "locationsCheckedAt": "2026-11-29T21:44:56.041Z"
     },
     {
       "id": "18693644",
@@ -5385,8 +5332,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:23:53.505Z",
-      "locationsCheckedAt": "2026-11-28T21:23:56.612Z"
+      "countsCheckedAt": "2026-11-29T21:45:00.642Z",
+      "locationsCheckedAt": "2026-11-29T21:45:03.187Z"
     },
     {
       "id": "44107480",
@@ -5409,8 +5356,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:24:01.240Z",
-      "locationsCheckedAt": "2026-11-28T21:24:04.197Z"
+      "countsCheckedAt": "2026-11-29T21:45:07.797Z",
+      "locationsCheckedAt": "2026-11-29T21:45:10.140Z"
     },
     {
       "id": "56437694",
@@ -5433,8 +5380,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:24:08.880Z",
-      "locationsCheckedAt": "2026-11-28T21:24:11.679Z"
+      "countsCheckedAt": "2026-11-29T21:45:15.174Z",
+      "locationsCheckedAt": "2026-11-29T21:45:18.109Z"
     },
     {
       "id": "52735921",
@@ -5453,8 +5400,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:24:17.035Z",
-      "locationsCheckedAt": "2026-11-28T21:24:20.257Z"
+      "countsCheckedAt": "2026-11-29T21:45:22.849Z",
+      "locationsCheckedAt": "2026-11-29T21:45:25.178Z"
     },
     {
       "id": "56646330",
@@ -5462,7 +5409,7 @@
       "status": "ok",
       "copies": 7,
       "available": 4,
-      "holds": 0,
+      "holds": 1,
       "availableCopies": [
         {
           "location": "Capitol Hill Branch",
@@ -5481,15 +5428,15 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:24:24.928Z",
-      "locationsCheckedAt": "2026-11-28T21:24:27.918Z"
+      "countsCheckedAt": "2026-11-29T21:45:29.755Z",
+      "locationsCheckedAt": "2026-11-29T21:45:32.071Z"
     },
     {
       "id": "54173267",
       "recordId": "S246C1019512",
       "status": "ok",
       "copies": 5,
-      "available": 5,
+      "available": 4,
       "holds": 1,
       "availableCopies": [
         {
@@ -5505,16 +5452,12 @@
           "status": "In"
         },
         {
-          "location": "Central Library",
-          "status": "Not yet shelved"
-        },
-        {
           "location": "Northeast Branch",
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:24:32.621Z",
-      "locationsCheckedAt": "2026-11-28T21:24:35.513Z"
+      "countsCheckedAt": "2026-11-29T21:45:36.739Z",
+      "locationsCheckedAt": "2026-11-29T21:45:39.631Z"
     },
     {
       "id": "43763",
@@ -5524,8 +5467,8 @@
       "available": 0,
       "holds": 3,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:24:40.262Z",
-      "locationsCheckedAt": "2026-11-28T21:24:43.292Z"
+      "countsCheckedAt": "2026-11-29T21:45:44.326Z",
+      "locationsCheckedAt": "2026-11-29T21:45:46.687Z"
     },
     {
       "id": "26854212",
@@ -5560,8 +5503,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:24:47.709Z",
-      "locationsCheckedAt": "2026-11-28T21:24:50.709Z"
+      "countsCheckedAt": "2026-11-29T21:45:51.182Z",
+      "locationsCheckedAt": "2026-11-29T21:45:53.586Z"
     },
     {
       "id": "61030718",
@@ -5584,8 +5527,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:24:55.182Z",
-      "locationsCheckedAt": "2026-11-28T21:24:58.066Z"
+      "countsCheckedAt": "2026-11-29T21:45:58.395Z",
+      "locationsCheckedAt": "2026-11-29T21:46:01.109Z"
     },
     {
       "id": "59576064",
@@ -5624,8 +5567,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:25:02.527Z",
-      "locationsCheckedAt": "2026-11-28T21:25:05.376Z"
+      "countsCheckedAt": "2026-11-29T21:46:05.616Z",
+      "locationsCheckedAt": "2026-11-29T21:46:07.907Z"
     },
     {
       "id": "60018643",
@@ -5640,8 +5583,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:25:10.293Z",
-      "locationsCheckedAt": "2026-11-28T21:25:13.134Z"
+      "countsCheckedAt": "2026-11-29T21:46:12.443Z",
+      "locationsCheckedAt": "2026-11-29T21:46:15.564Z"
     },
     {
       "id": "41104077",
@@ -5651,8 +5594,8 @@
       "available": 0,
       "holds": 5,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:25:17.719Z",
-      "locationsCheckedAt": "2026-11-28T21:25:20.644Z"
+      "countsCheckedAt": "2026-11-29T21:46:20.044Z",
+      "locationsCheckedAt": "2026-11-29T21:46:22.495Z"
     },
     {
       "id": "26032825",
@@ -5660,10 +5603,10 @@
       "status": "ok",
       "copies": 12,
       "available": 0,
-      "holds": 7,
+      "holds": 8,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:25:25.297Z",
-      "locationsCheckedAt": "2026-11-28T21:25:28.422Z"
+      "countsCheckedAt": "2026-11-29T21:46:27.025Z",
+      "locationsCheckedAt": "2026-11-29T21:46:29.415Z"
     },
     {
       "id": "54621096",
@@ -5694,8 +5637,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:25:33.045Z",
-      "locationsCheckedAt": "2026-11-28T21:25:35.999Z"
+      "countsCheckedAt": "2026-11-29T21:46:33.906Z",
+      "locationsCheckedAt": "2026-11-29T21:46:36.432Z"
     },
     {
       "id": "61054804",
@@ -5754,8 +5697,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:25:40.704Z",
-      "locationsCheckedAt": "2026-11-28T21:25:43.645Z"
+      "countsCheckedAt": "2026-11-29T21:46:40.888Z",
+      "locationsCheckedAt": "2026-11-29T21:46:43.409Z"
     },
     {
       "id": "52366322",
@@ -5786,8 +5729,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:25:48.465Z",
-      "locationsCheckedAt": "2026-11-28T21:25:51.306Z"
+      "countsCheckedAt": "2026-11-29T21:46:48.667Z",
+      "locationsCheckedAt": "2026-11-29T21:46:52.273Z"
     },
     {
       "id": "60097451",
@@ -5797,8 +5740,8 @@
       "available": 0,
       "holds": 3,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:25:55.763Z",
-      "locationsCheckedAt": "2026-11-28T21:25:58.604Z"
+      "countsCheckedAt": "2026-11-29T21:46:56.958Z",
+      "locationsCheckedAt": "2026-11-29T21:46:59.345Z"
     },
     {
       "id": "31945128",
@@ -5813,8 +5756,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:26:03.110Z",
-      "locationsCheckedAt": "2026-11-28T21:26:05.928Z"
+      "countsCheckedAt": "2026-11-29T21:47:03.955Z",
+      "locationsCheckedAt": "2026-11-29T21:47:06.815Z"
     },
     {
       "id": "16131077",
@@ -5829,8 +5772,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:26:10.934Z",
-      "locationsCheckedAt": "2026-11-28T21:26:13.247Z"
+      "countsCheckedAt": "2026-11-29T21:47:11.292Z",
+      "locationsCheckedAt": "2026-11-29T21:47:14.107Z"
     },
     {
       "id": "853510",
@@ -5840,8 +5783,8 @@
       "available": 0,
       "holds": 1,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:26:17.841Z",
-      "locationsCheckedAt": "2026-11-28T21:26:20.738Z"
+      "countsCheckedAt": "2026-11-29T21:47:18.700Z",
+      "locationsCheckedAt": "2026-11-29T21:47:21.597Z"
     },
     {
       "id": "60147181",
@@ -5864,8 +5807,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:26:25.424Z",
-      "locationsCheckedAt": "2026-11-28T21:26:27.783Z"
+      "countsCheckedAt": "2026-11-29T21:47:26.208Z",
+      "locationsCheckedAt": "2026-11-29T21:47:28.627Z"
     },
     {
       "id": "60613406",
@@ -5880,8 +5823,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:26:32.221Z",
-      "locationsCheckedAt": "2026-11-28T21:26:35.082Z"
+      "countsCheckedAt": "2026-11-29T21:47:33.564Z",
+      "locationsCheckedAt": "2026-11-29T21:47:35.925Z"
     },
     {
       "id": "60243188",
@@ -5916,8 +5859,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:26:39.667Z",
-      "locationsCheckedAt": "2026-11-28T21:26:42.537Z"
+      "countsCheckedAt": "2026-11-29T21:47:40.445Z",
+      "locationsCheckedAt": "2026-11-29T21:47:43.042Z"
     },
     {
       "id": "60417443",
@@ -5956,8 +5899,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:26:46.937Z",
-      "locationsCheckedAt": "2026-11-28T21:26:49.691Z"
+      "countsCheckedAt": "2026-11-29T21:47:47.493Z",
+      "locationsCheckedAt": "2026-11-29T21:47:49.847Z"
     },
     {
       "id": "60149573",
@@ -5965,7 +5908,7 @@
       "status": "ok",
       "copies": 20,
       "available": 10,
-      "holds": 0,
+      "holds": 1,
       "availableCopies": [
         {
           "location": "Beacon Hill Branch",
@@ -6008,8 +5951,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:26:54.260Z",
-      "locationsCheckedAt": "2026-11-28T21:26:57.082Z"
+      "countsCheckedAt": "2026-11-29T21:47:54.476Z",
+      "locationsCheckedAt": "2026-11-29T21:47:57.467Z"
     },
     {
       "id": "59678834",
@@ -6024,17 +5967,21 @@
           "status": "Not yet shelved"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:27:01.517Z",
-      "locationsCheckedAt": "2026-11-28T21:27:03.813Z"
+      "countsCheckedAt": "2026-11-29T21:48:01.902Z",
+      "locationsCheckedAt": "2026-11-29T21:48:04.763Z"
     },
     {
       "id": "55209468",
       "recordId": "S246C960824",
       "status": "ok",
       "copies": 4,
-      "available": 2,
+      "available": 3,
       "holds": 0,
       "availableCopies": [
+        {
+          "location": "Central Library",
+          "status": "Not yet shelved"
+        },
         {
           "location": "High Point Branch",
           "status": "In"
@@ -6044,8 +5991,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:27:08.343Z",
-      "locationsCheckedAt": "2026-11-28T21:27:11.192Z"
+      "countsCheckedAt": "2026-11-29T21:48:09.192Z",
+      "locationsCheckedAt": "2026-11-29T21:48:12.362Z"
     },
     {
       "id": "55959443",
@@ -6060,8 +6007,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:27:15.640Z",
-      "locationsCheckedAt": "2026-11-28T21:27:17.907Z"
+      "countsCheckedAt": "2026-11-29T21:48:17.148Z",
+      "locationsCheckedAt": "2026-11-29T21:48:20.067Z"
     },
     {
       "id": "6514",
@@ -6069,21 +6016,21 @@
       "status": "ok",
       "copies": 15,
       "available": 0,
-      "holds": 17,
+      "holds": 16,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:27:22.359Z",
-      "locationsCheckedAt": "2026-11-28T21:27:24.692Z"
+      "countsCheckedAt": "2026-11-29T21:48:25.067Z",
+      "locationsCheckedAt": "2026-11-29T21:48:28.215Z"
     },
     {
       "id": "11297",
       "recordId": "S246C261179",
       "status": "ok",
-      "copies": 6,
+      "copies": 7,
       "available": 0,
-      "holds": 9,
+      "holds": 11,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:27:29.302Z",
-      "locationsCheckedAt": "2026-11-28T21:27:31.670Z"
+      "countsCheckedAt": "2026-11-29T21:48:32.770Z",
+      "locationsCheckedAt": "2026-11-29T21:48:35.673Z"
     },
     {
       "id": "55881109",
@@ -6106,8 +6053,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:27:36.239Z",
-      "locationsCheckedAt": "2026-11-28T21:27:39.062Z"
+      "countsCheckedAt": "2026-11-29T21:48:40.426Z",
+      "locationsCheckedAt": "2026-11-29T21:48:42.762Z"
     },
     {
       "id": "58673067",
@@ -6126,8 +6073,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:27:43.657Z",
-      "locationsCheckedAt": "2026-11-28T21:27:46.457Z"
+      "countsCheckedAt": "2026-11-29T21:48:47.300Z",
+      "locationsCheckedAt": "2026-11-29T21:48:49.851Z"
     },
     {
       "id": "38787",
@@ -6174,8 +6121,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:27:50.976Z",
-      "locationsCheckedAt": "2026-11-28T21:27:53.817Z"
+      "countsCheckedAt": "2026-11-29T21:48:54.317Z",
+      "locationsCheckedAt": "2026-11-29T21:48:56.995Z"
     },
     {
       "id": "50202953",
@@ -6183,10 +6130,10 @@
       "status": "ok",
       "copies": 17,
       "available": 0,
-      "holds": 166,
+      "holds": 168,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:27:58.228Z",
-      "locationsCheckedAt": "2026-11-28T21:28:01.010Z"
+      "countsCheckedAt": "2026-11-29T21:49:01.769Z",
+      "locationsCheckedAt": "2026-11-29T21:49:04.213Z"
     },
     {
       "id": "58690308",
@@ -6194,7 +6141,7 @@
       "status": "ok",
       "copies": 15,
       "available": 2,
-      "holds": 1,
+      "holds": 2,
       "availableCopies": [
         {
           "location": "Central Library",
@@ -6205,24 +6152,19 @@
           "status": "Not yet shelved"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:28:06.299Z",
-      "locationsCheckedAt": "2026-11-28T21:28:09.506Z"
+      "countsCheckedAt": "2026-11-29T21:49:08.893Z",
+      "locationsCheckedAt": "2026-11-29T21:49:12.030Z"
     },
     {
       "id": "31196",
       "recordId": "S246C362993",
       "status": "ok",
       "copies": 5,
-      "available": 1,
+      "available": 0,
       "holds": 1,
-      "availableCopies": [
-        {
-          "location": "Central Library",
-          "status": "In"
-        }
-      ],
-      "countsCheckedAt": "2026-11-28T21:28:14.019Z",
-      "locationsCheckedAt": "2026-11-28T21:28:16.811Z"
+      "availableCopies": [],
+      "countsCheckedAt": "2026-11-29T21:49:16.530Z",
+      "locationsCheckedAt": "2026-11-29T21:49:18.979Z"
     },
     {
       "id": "55425310",
@@ -6232,8 +6174,8 @@
       "available": 0,
       "holds": 0,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:28:21.902Z",
-      "locationsCheckedAt": "2026-11-28T21:28:25.676Z"
+      "countsCheckedAt": "2026-11-29T21:49:23.450Z",
+      "locationsCheckedAt": "2026-11-29T21:49:25.785Z"
     },
     {
       "id": "41150380",
@@ -6260,8 +6202,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:28:31.258Z",
-      "locationsCheckedAt": "2026-11-28T21:28:34.346Z"
+      "countsCheckedAt": "2026-11-29T21:49:30.343Z",
+      "locationsCheckedAt": "2026-11-29T21:49:32.648Z"
     },
     {
       "id": "50523477",
@@ -6271,8 +6213,8 @@
       "available": 0,
       "holds": 0,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:28:38.898Z",
-      "locationsCheckedAt": "2026-11-28T21:28:41.910Z"
+      "countsCheckedAt": "2026-11-29T21:49:37.107Z",
+      "locationsCheckedAt": "2026-11-29T21:49:39.762Z"
     },
     {
       "id": "50887097",
@@ -6282,8 +6224,8 @@
       "available": 0,
       "holds": 14,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:28:46.771Z",
-      "locationsCheckedAt": "2026-11-28T21:28:50.609Z"
+      "countsCheckedAt": "2026-11-29T21:49:44.228Z",
+      "locationsCheckedAt": "2026-11-29T21:49:47.384Z"
     },
     {
       "id": "320",
@@ -6295,7 +6237,7 @@
       "availableCopies": [
         {
           "location": "Central Library",
-          "status": "Not yet shelved"
+          "status": "In"
         },
         {
           "location": "Northeast Branch",
@@ -6307,11 +6249,11 @@
         },
         {
           "location": "South Park Branch",
-          "status": "Not yet shelved"
+          "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:28:55.980Z",
-      "locationsCheckedAt": "2026-11-28T21:28:59.383Z"
+      "countsCheckedAt": "2026-11-29T21:49:51.828Z",
+      "locationsCheckedAt": "2026-11-29T21:49:54.289Z"
     },
     {
       "id": "58536014",
@@ -6338,8 +6280,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:29:04.199Z",
-      "locationsCheckedAt": "2026-11-28T21:29:06.661Z"
+      "countsCheckedAt": "2026-11-29T21:49:58.767Z",
+      "locationsCheckedAt": "2026-11-29T21:50:01.846Z"
     },
     {
       "id": "35068946",
@@ -6362,8 +6304,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:29:11.811Z",
-      "locationsCheckedAt": "2026-11-28T21:29:14.619Z"
+      "countsCheckedAt": "2026-11-29T21:50:06.997Z",
+      "locationsCheckedAt": "2026-11-29T21:50:10.822Z"
     },
     {
       "id": "57717410",
@@ -6375,7 +6317,7 @@
       "availableCopies": [
         {
           "location": "Beacon Hill Branch",
-          "status": "Not yet shelved"
+          "status": "In"
         },
         {
           "location": "Central Library",
@@ -6410,8 +6352,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:29:19.083Z",
-      "locationsCheckedAt": "2026-11-28T21:29:21.964Z"
+      "countsCheckedAt": "2026-11-29T21:50:15.481Z",
+      "locationsCheckedAt": "2026-11-29T21:50:17.844Z"
     },
     {
       "id": "42201995",
@@ -6419,10 +6361,10 @@
       "status": "ok",
       "copies": 8,
       "available": 0,
-      "holds": 2,
+      "holds": 1,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:29:26.646Z",
-      "locationsCheckedAt": "2026-11-28T21:29:30.107Z"
+      "countsCheckedAt": "2026-11-29T21:50:22.490Z",
+      "locationsCheckedAt": "2026-11-29T21:50:25.339Z"
     },
     {
       "id": "57850266",
@@ -6441,8 +6383,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:29:34.686Z",
-      "locationsCheckedAt": "2026-11-28T21:29:37.395Z"
+      "countsCheckedAt": "2026-11-29T21:50:29.873Z",
+      "locationsCheckedAt": "2026-11-29T21:50:32.932Z"
     },
     {
       "id": "36510722",
@@ -6452,8 +6394,8 @@
       "available": 0,
       "holds": 0,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:29:42.163Z",
-      "locationsCheckedAt": "2026-11-28T21:29:45.449Z"
+      "countsCheckedAt": "2026-11-29T21:50:37.408Z",
+      "locationsCheckedAt": "2026-11-29T21:50:39.784Z"
     },
     {
       "id": "18774964",
@@ -6461,10 +6403,10 @@
       "status": "ok",
       "copies": 7,
       "available": 0,
-      "holds": 7,
+      "holds": 8,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:29:50.101Z",
-      "locationsCheckedAt": "2026-11-28T21:29:53.218Z"
+      "countsCheckedAt": "2026-11-29T21:50:44.261Z",
+      "locationsCheckedAt": "2026-11-29T21:50:46.528Z"
     },
     {
       "id": "58812994",
@@ -6483,8 +6425,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:29:58.278Z",
-      "locationsCheckedAt": "2026-11-28T21:30:01.622Z"
+      "countsCheckedAt": "2026-11-29T21:50:51.079Z",
+      "locationsCheckedAt": "2026-11-29T21:50:53.319Z"
     },
     {
       "id": "662",
@@ -6492,7 +6434,7 @@
       "status": "ok",
       "copies": 5,
       "available": 4,
-      "holds": 0,
+      "holds": 1,
       "availableCopies": [
         {
           "location": "Central Library",
@@ -6511,8 +6453,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:30:06.336Z",
-      "locationsCheckedAt": "2026-11-28T21:30:10.275Z"
+      "countsCheckedAt": "2026-11-29T21:50:57.783Z",
+      "locationsCheckedAt": "2026-11-29T21:51:00.222Z"
     },
     {
       "id": "13623848",
@@ -6522,8 +6464,8 @@
       "available": 0,
       "holds": 123,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:30:15.215Z",
-      "locationsCheckedAt": "2026-11-28T21:30:18.505Z"
+      "countsCheckedAt": "2026-11-29T21:51:05.139Z",
+      "locationsCheckedAt": "2026-11-29T21:51:08.523Z"
     },
     {
       "id": "29589074",
@@ -6533,8 +6475,8 @@
       "available": 0,
       "holds": 1,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:30:23.225Z",
-      "locationsCheckedAt": "2026-11-28T21:30:26.129Z"
+      "countsCheckedAt": "2026-11-29T21:51:13.036Z",
+      "locationsCheckedAt": "2026-11-29T21:51:15.794Z"
     },
     {
       "id": "40595446",
@@ -6549,8 +6491,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:30:32.621Z",
-      "locationsCheckedAt": "2026-11-28T21:30:36.210Z"
+      "countsCheckedAt": "2026-11-29T21:51:20.186Z",
+      "locationsCheckedAt": "2026-11-29T21:51:22.838Z"
     },
     {
       "id": "51152447",
@@ -6601,8 +6543,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:30:42.004Z",
-      "locationsCheckedAt": "2026-11-28T21:30:45.294Z"
+      "countsCheckedAt": "2026-11-29T21:51:27.303Z",
+      "locationsCheckedAt": "2026-11-29T21:51:29.807Z"
     },
     {
       "id": "58772722",
@@ -6625,17 +6567,21 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:30:51.174Z",
-      "locationsCheckedAt": "2026-11-28T21:30:54.140Z"
+      "countsCheckedAt": "2026-11-29T21:51:34.329Z",
+      "locationsCheckedAt": "2026-11-29T21:51:36.612Z"
     },
     {
       "id": "41880609",
       "recordId": "S246C829911",
       "status": "ok",
       "copies": 29,
-      "available": 7,
+      "available": 8,
       "holds": 1,
       "availableCopies": [
+        {
+          "location": "Ballard Branch",
+          "status": "Not yet shelved"
+        },
         {
           "location": "Ballard Branch",
           "status": "In"
@@ -6665,8 +6611,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:30:58.904Z",
-      "locationsCheckedAt": "2026-11-28T21:31:02.060Z"
+      "countsCheckedAt": "2026-11-29T21:51:41.835Z",
+      "locationsCheckedAt": "2026-11-29T21:51:44.087Z"
     },
     {
       "id": "34184307",
@@ -6713,8 +6659,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:31:06.890Z",
-      "locationsCheckedAt": "2026-11-28T21:31:09.998Z"
+      "countsCheckedAt": "2026-11-29T21:51:48.982Z",
+      "locationsCheckedAt": "2026-11-29T21:51:51.264Z"
     },
     {
       "id": "58353827",
@@ -6729,8 +6675,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:31:14.534Z",
-      "locationsCheckedAt": "2026-11-28T21:31:17.220Z"
+      "countsCheckedAt": "2026-11-29T21:51:55.699Z",
+      "locationsCheckedAt": "2026-11-29T21:51:57.956Z"
     },
     {
       "id": "57658071",
@@ -6749,8 +6695,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:31:21.792Z",
-      "locationsCheckedAt": "2026-11-28T21:31:25.284Z"
+      "countsCheckedAt": "2026-11-29T21:52:02.387Z",
+      "locationsCheckedAt": "2026-11-29T21:52:04.757Z"
     },
     {
       "id": "59228212",
@@ -6765,8 +6711,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:31:30.098Z",
-      "locationsCheckedAt": "2026-11-28T21:31:32.623Z"
+      "countsCheckedAt": "2026-11-29T21:52:09.754Z",
+      "locationsCheckedAt": "2026-11-29T21:52:12.006Z"
     },
     {
       "id": "30983000",
@@ -6785,8 +6731,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:31:36.907Z",
-      "locationsCheckedAt": "2026-11-28T21:31:39.284Z"
+      "countsCheckedAt": "2026-11-29T21:52:16.429Z",
+      "locationsCheckedAt": "2026-11-29T21:52:18.797Z"
     },
     {
       "id": "1099301",
@@ -6801,8 +6747,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:31:43.637Z",
-      "locationsCheckedAt": "2026-11-28T21:31:46.305Z"
+      "countsCheckedAt": "2026-11-29T21:52:23.298Z",
+      "locationsCheckedAt": "2026-11-29T21:52:25.631Z"
     },
     {
       "id": "357209",
@@ -6821,8 +6767,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:31:51.180Z",
-      "locationsCheckedAt": "2026-11-28T21:31:54.317Z"
+      "countsCheckedAt": "2026-11-29T21:52:30.007Z",
+      "locationsCheckedAt": "2026-11-29T21:52:32.402Z"
     },
     {
       "id": "42863088",
@@ -6841,8 +6787,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:31:58.823Z",
-      "locationsCheckedAt": "2026-11-28T21:32:01.593Z"
+      "countsCheckedAt": "2026-11-29T21:52:36.929Z",
+      "locationsCheckedAt": "2026-11-29T21:52:39.341Z"
     },
     {
       "id": "241375385",
@@ -6869,8 +6815,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:32:05.945Z",
-      "locationsCheckedAt": "2026-11-28T21:32:08.234Z"
+      "countsCheckedAt": "2026-11-29T21:52:43.775Z",
+      "locationsCheckedAt": "2026-11-29T21:52:45.979Z"
     },
     {
       "id": "255420470",
@@ -6878,18 +6824,18 @@
       "status": "ok",
       "copies": 19,
       "available": 0,
-      "holds": 96,
+      "holds": 97,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:32:12.779Z",
-      "locationsCheckedAt": "2026-11-28T21:32:15.305Z"
+      "countsCheckedAt": "2026-11-29T21:52:50.532Z",
+      "locationsCheckedAt": "2026-11-29T21:52:53.557Z"
     },
     {
       "id": "231126885",
       "recordId": "S246C1319980",
       "status": "ok",
       "copies": 168,
-      "available": 52,
-      "holds": 1,
+      "available": 54,
+      "holds": 0,
       "availableCopies": [
         {
           "location": "Ballard Branch",
@@ -6916,6 +6862,10 @@
           "status": "In"
         },
         {
+          "location": "Broadview Branch",
+          "status": "In"
+        },
+        {
           "location": "Capitol Hill Branch",
           "status": "In"
         },
@@ -6930,6 +6880,10 @@
         {
           "location": "Central Library",
           "status": "In"
+        },
+        {
+          "location": "Central Library",
+          "status": "Not yet shelved"
         },
         {
           "location": "Central Library",
@@ -6948,7 +6902,7 @@
           "status": "In"
         },
         {
-          "location": "Greenwood Branch",
+          "location": "Green Lake Branch",
           "status": "In"
         },
         {
@@ -6993,7 +6947,7 @@
         },
         {
           "location": "Magnolia Branch",
-          "status": "Not yet shelved"
+          "status": "In"
         },
         {
           "location": "Magnolia Branch",
@@ -7009,10 +6963,6 @@
         },
         {
           "location": "Montlake Branch",
-          "status": "Not yet shelved"
-        },
-        {
-          "location": "NewHolly Branch",
           "status": "In"
         },
         {
@@ -7024,11 +6974,7 @@
           "status": "In"
         },
         {
-          "location": "Northeast Branch",
-          "status": "In"
-        },
-        {
-          "location": "Northeast Branch",
+          "location": "NewHolly Branch",
           "status": "In"
         },
         {
@@ -7053,6 +6999,10 @@
         },
         {
           "location": "Northgate Branch",
+          "status": "In"
+        },
+        {
+          "location": "Queen Anne Branch",
           "status": "In"
         },
         {
@@ -7096,12 +7046,16 @@
           "status": "In"
         },
         {
+          "location": "Southwest Branch",
+          "status": "In"
+        },
+        {
           "location": "Wallingford Branch",
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:32:20.604Z",
-      "locationsCheckedAt": "2026-11-28T21:32:23.815Z"
+      "countsCheckedAt": "2026-11-29T21:52:58.544Z",
+      "locationsCheckedAt": "2026-11-29T21:53:01.363Z"
     },
     {
       "id": "195391751",
@@ -7140,19 +7094,19 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:32:28.278Z",
-      "locationsCheckedAt": "2026-11-28T21:32:31.020Z"
+      "countsCheckedAt": "2026-11-29T21:53:05.781Z",
+      "locationsCheckedAt": "2026-11-29T21:53:07.997Z"
     },
     {
       "id": "4981",
       "recordId": "S246C483924",
       "status": "ok",
-      "copies": 12,
+      "copies": 10,
       "available": 0,
       "holds": 5,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:32:35.771Z",
-      "locationsCheckedAt": "2026-11-28T21:32:38.194Z"
+      "countsCheckedAt": "2026-11-29T21:53:12.535Z",
+      "locationsCheckedAt": "2026-11-29T21:53:15.533Z"
     },
     {
       "id": "7144",
@@ -7162,8 +7116,8 @@
       "available": 0,
       "holds": 17,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:32:42.857Z",
-      "locationsCheckedAt": "2026-11-28T21:32:45.979Z"
+      "countsCheckedAt": "2026-11-29T21:53:20.214Z",
+      "locationsCheckedAt": "2026-11-29T21:53:22.530Z"
     },
     {
       "id": "24800",
@@ -7173,8 +7127,8 @@
       "available": 0,
       "holds": 78,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:32:50.468Z",
-      "locationsCheckedAt": "2026-11-28T21:32:53.245Z"
+      "countsCheckedAt": "2026-11-29T21:53:27.405Z",
+      "locationsCheckedAt": "2026-11-29T21:53:30.720Z"
     },
     {
       "id": "164154",
@@ -7184,8 +7138,8 @@
       "available": 0,
       "holds": 12,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:32:57.737Z",
-      "locationsCheckedAt": "2026-11-28T21:33:00.640Z"
+      "countsCheckedAt": "2026-11-29T21:53:35.230Z",
+      "locationsCheckedAt": "2026-11-29T21:53:38.094Z"
     },
     {
       "id": "1329610",
@@ -7200,15 +7154,15 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:33:05.211Z",
-      "locationsCheckedAt": "2026-11-28T21:33:07.913Z"
+      "countsCheckedAt": "2026-11-29T21:53:42.662Z",
+      "locationsCheckedAt": "2026-11-29T21:53:44.861Z"
     },
     {
       "id": "9317452",
       "recordId": "S246C464209",
       "status": "error",
       "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n  - waiting for getByRole('main').getByText(/^\\d+ on hold$/).first() to be visible\n",
-      "checkedAt": "2026-11-28T21:33:31.554Z"
+      "checkedAt": "2026-11-29T21:54:08.487Z"
     },
     {
       "id": "32718027",
@@ -7218,8 +7172,8 @@
       "available": 0,
       "holds": 16,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:33:36.316Z",
-      "locationsCheckedAt": "2026-11-28T21:33:39.293Z"
+      "countsCheckedAt": "2026-11-29T21:54:12.983Z",
+      "locationsCheckedAt": "2026-11-29T21:54:15.384Z"
     },
     {
       "id": "40796176",
@@ -7229,8 +7183,8 @@
       "available": 0,
       "holds": 2,
       "availableCopies": [],
-      "countsCheckedAt": "2026-11-28T21:33:43.777Z",
-      "locationsCheckedAt": "2026-11-28T21:33:46.754Z"
+      "countsCheckedAt": "2026-11-29T21:54:19.859Z",
+      "locationsCheckedAt": "2026-11-29T21:54:22.379Z"
     },
     {
       "id": "42366547",
@@ -7249,35 +7203,31 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:33:51.328Z",
-      "locationsCheckedAt": "2026-11-28T21:33:54.483Z"
+      "countsCheckedAt": "2026-11-29T21:54:27.198Z",
+      "locationsCheckedAt": "2026-11-29T21:54:29.709Z"
     },
     {
       "id": "51102251",
       "recordId": "S246C985231",
       "status": "ok",
       "copies": 5,
-      "available": 2,
+      "available": 1,
       "holds": 0,
       "availableCopies": [
-        {
-          "location": "Ballard Branch",
-          "status": "In"
-        },
         {
           "location": "Lake City Branch",
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:33:59.144Z",
-      "locationsCheckedAt": "2026-11-28T21:34:02.145Z"
+      "countsCheckedAt": "2026-11-29T21:54:35.105Z",
+      "locationsCheckedAt": "2026-11-29T21:54:39.087Z"
     },
     {
       "id": "52045757",
       "recordId": "S246C962053",
       "status": "ok",
       "copies": 14,
-      "available": 10,
+      "available": 9,
       "holds": 0,
       "availableCopies": [
         {
@@ -7301,10 +7251,6 @@
           "status": "In"
         },
         {
-          "location": "Montlake Branch",
-          "status": "In"
-        },
-        {
           "location": "Northgate Branch",
           "status": "Not yet shelved"
         },
@@ -7321,8 +7267,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:34:06.819Z",
-      "locationsCheckedAt": "2026-11-28T21:34:09.879Z"
+      "countsCheckedAt": "2026-11-29T21:54:44.367Z",
+      "locationsCheckedAt": "2026-11-29T21:54:47.558Z"
     },
     {
       "id": "54776198",
@@ -7341,8 +7287,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:34:14.640Z",
-      "locationsCheckedAt": "2026-11-28T21:34:17.806Z"
+      "countsCheckedAt": "2026-11-29T21:54:52.755Z",
+      "locationsCheckedAt": "2026-11-29T21:54:55.126Z"
     },
     {
       "id": "59808133",
@@ -7385,8 +7331,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:34:23.124Z",
-      "locationsCheckedAt": "2026-11-28T21:34:26.088Z"
+      "countsCheckedAt": "2026-11-29T21:54:59.521Z",
+      "locationsCheckedAt": "2026-11-29T21:55:01.820Z"
     },
     {
       "id": "75596597",
@@ -7413,8 +7359,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:34:30.569Z",
-      "locationsCheckedAt": "2026-11-28T21:34:33.611Z"
+      "countsCheckedAt": "2026-11-29T21:55:06.380Z",
+      "locationsCheckedAt": "2026-11-29T21:55:08.806Z"
     },
     {
       "id": "199396641",
@@ -7441,8 +7387,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:34:38.308Z",
-      "locationsCheckedAt": "2026-11-28T21:34:41.416Z"
+      "countsCheckedAt": "2026-11-29T21:55:13.443Z",
+      "locationsCheckedAt": "2026-11-29T21:55:15.633Z"
     },
     {
       "id": "203020280",
@@ -7485,8 +7431,8 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:34:45.882Z",
-      "locationsCheckedAt": "2026-11-28T21:34:48.872Z"
+      "countsCheckedAt": "2026-11-29T21:55:20.224Z",
+      "locationsCheckedAt": "2026-11-29T21:55:22.566Z"
     },
     {
       "id": "203648169",
@@ -7517,9 +7463,9 @@
           "status": "In"
         }
       ],
-      "countsCheckedAt": "2026-11-28T21:34:53.426Z",
-      "locationsCheckedAt": "2026-11-28T21:34:56.366Z"
+      "countsCheckedAt": "2026-11-29T21:55:27.011Z",
+      "locationsCheckedAt": "2026-11-29T21:55:30.189Z"
     }
   ],
-  "completedAt": "2026-11-28T21:34:56.400Z"
+  "completedAt": "2026-11-29T21:55:30.235Z"
 }
